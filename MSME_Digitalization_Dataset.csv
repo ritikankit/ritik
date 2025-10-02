@@ -1,0 +1,1001 @@
+Firm_ID,Sector,Location,Firm_Size,Owner_Gender,Annual_Revenue_Lakhs,Employees,Digital_Adoption_Level,Uses_Ecommerce,Uses_Digital_Payments,Marketing_Channels,Digital_Skills_Score,Government_Support,Revenue_Growth_Rate,Challenges
+MSME_0001,Manufacturing,Urban,Micro,Female,44.58,5,Medium,Yes,Yes,Social Media,3,No,-9.81,Skills
+MSME_0002,Healthcare,Semi-Urban,Micro,Female,24.24,4,Low,Yes,No,E-commerce,1,No,-21.13,Skills
+MSME_0003,Services,Rural,Medium,Male,13.96,200,Medium,Yes,No,WhatsApp,8,No,-0.14,Cybersecurity
+MSME_0004,Manufacturing,Semi-Urban,Micro,Male,26.4,5,Medium,No,Yes,Social Media,7,No,4.65,Infrastructure
+MSME_0005,Retail,Rural,Micro,Male,15.25,5,Low,No,Yes,WhatsApp,4,No,-1.13,Skills
+MSME_0006,Retail,Semi-Urban,Small,Female,13.24,24,Medium,Yes,No,None,9,Yes,0.4,Skills
+MSME_0007,Retail,Semi-Urban,Micro,Female,10.05,1,Low,Yes,Yes,E-commerce,4,No,1.64,Finance
+MSME_0008,Textile,Rural,Small,Male,7.02,46,Medium,No,No,Multiple,1,No,10.77,Skills
+MSME_0009,Services,Urban,Micro,Female,15.9,3,Low,No,Yes,Social Media,10,No,-5.34,Infrastructure
+MSME_0010,Services,Urban,Micro,Male,22.08,2,High,Yes,Yes,Social Media,1,Yes,4.22,Cybersecurity
+MSME_0011,Retail,Urban,Micro,Male,18.95,4,Low,Yes,Yes,Multiple,1,No,4.3,Culture
+MSME_0012,Healthcare,Rural,Micro,Male,15.65,4,High,No,Yes,WhatsApp,1,No,10.55,Skills
+MSME_0013,Food,Rural,Medium,Male,11.39,101,Low,Yes,No,E-commerce,4,No,16.62,Skills
+MSME_0014,Retail,Urban,Micro,Male,28.93,3,Medium,Yes,No,None,1,Yes,21.84,Finance
+MSME_0015,Retail,Semi-Urban,Micro,Male,9.11,7,Low,No,Yes,WhatsApp,2,No,-2.46,Finance
+MSME_0016,Retail,Rural,Micro,Male,32.0,9,High,No,Yes,None,4,No,-15.0,Skills
+MSME_0017,Retail,Urban,Micro,Female,11.01,5,Low,Yes,No,Social Media,7,No,2.58,Skills
+MSME_0018,Manufacturing,Semi-Urban,Small,Male,12.79,13,Low,Yes,Yes,Social Media,2,Yes,-10.89,Finance
+MSME_0019,Manufacturing,Rural,Micro,Male,8.33,2,Medium,Yes,Yes,Social Media,8,No,32.35,Infrastructure
+MSME_0020,Retail,Urban,Small,Female,14.87,11,Low,Yes,Yes,Multiple,7,Yes,-3.73,Infrastructure
+MSME_0021,Services,Semi-Urban,Medium,Male,36.06,118,Low,No,No,Social Media,9,Yes,10.64,Finance
+MSME_0022,Retail,Urban,Micro,Male,27.37,7,High,Yes,No,None,6,No,14.34,Culture
+MSME_0023,Retail,Rural,Medium,Female,36.13,59,High,No,Yes,Multiple,4,No,8.41,Finance
+MSME_0024,Manufacturing,Rural,Micro,Male,27.48,9,Low,No,Yes,E-commerce,6,No,25.77,Skills
+MSME_0025,Manufacturing,Rural,Micro,Male,10.36,7,High,Yes,No,E-commerce,4,No,2.98,Culture
+MSME_0026,Food,Urban,Micro,Male,16.47,5,Medium,Yes,No,WhatsApp,7,No,-3.35,Skills
+MSME_0027,Retail,Rural,Small,Female,12.58,19,Low,No,Yes,WhatsApp,9,No,-3.87,Cybersecurity
+MSME_0028,Manufacturing,Rural,Medium,Male,44.63,59,Medium,No,Yes,WhatsApp,3,Yes,12.5,Finance
+MSME_0029,Manufacturing,Urban,Micro,Female,9.8,6,Medium,No,No,E-commerce,3,No,3.1,Infrastructure
+MSME_0030,Retail,Rural,Small,Male,34.34,36,High,Yes,Yes,Multiple,2,No,-3.86,Infrastructure
+MSME_0031,Services,Urban,Micro,Male,34.32,3,Low,No,Yes,Multiple,1,No,9.41,Infrastructure
+MSME_0032,Retail,Semi-Urban,Micro,Male,60.21,5,Medium,No,Yes,Multiple,1,No,12.09,Culture
+MSME_0033,Retail,Urban,Micro,Female,15.71,8,Low,No,Yes,Multiple,3,No,7.71,Infrastructure
+MSME_0034,Education,Urban,Medium,Male,30.8,242,Low,Yes,Yes,WhatsApp,7,No,14.0,Culture
+MSME_0035,Healthcare,Urban,Small,Male,78.96,37,Low,No,Yes,None,9,Yes,5.88,Finance
+MSME_0036,Food,Semi-Urban,Micro,Male,13.87,1,High,No,No,Multiple,2,Yes,-0.94,Skills
+MSME_0037,Retail,Urban,Micro,Male,8.0,7,High,Yes,Yes,WhatsApp,7,No,13.11,Infrastructure
+MSME_0038,Retail,Semi-Urban,Micro,Other,6.5,5,Medium,No,Yes,Multiple,1,No,-3.9,Infrastructure
+MSME_0039,Services,Urban,Micro,Male,30.8,5,Medium,Yes,Yes,WhatsApp,2,Yes,-6.29,Cybersecurity
+MSME_0040,Manufacturing,Urban,Micro,Male,6.49,1,Low,Yes,No,E-commerce,6,Yes,16.56,Finance
+MSME_0041,Retail,Semi-Urban,Small,Male,16.06,18,Low,Yes,No,None,5,No,1.52,Skills
+MSME_0042,Manufacturing,Semi-Urban,Micro,Female,26.11,1,Low,No,Yes,Multiple,8,No,21.66,Infrastructure
+MSME_0043,Retail,Urban,Micro,Male,22.45,5,Low,Yes,No,Social Media,2,Yes,13.57,Culture
+MSME_0044,Education,Semi-Urban,Micro,Male,25.93,9,Medium,No,Yes,None,1,Yes,0.76,Cybersecurity
+MSME_0045,Retail,Rural,Small,Female,22.95,40,Medium,No,No,E-commerce,7,No,9.86,Skills
+MSME_0046,Services,Semi-Urban,Small,Female,43.26,49,Low,Yes,Yes,Social Media,6,No,30.28,Finance
+MSME_0047,Retail,Urban,Micro,Male,11.34,6,Low,No,No,None,8,Yes,12.54,Skills
+MSME_0048,Manufacturing,Urban,Small,Male,13.38,28,Low,No,Yes,E-commerce,8,Yes,10.82,Skills
+MSME_0049,Manufacturing,Rural,Micro,Male,12.63,4,Medium,No,Yes,None,2,No,-0.95,Cybersecurity
+MSME_0050,Retail,Urban,Micro,Male,33.05,2,High,No,No,WhatsApp,8,No,23.45,Skills
+MSME_0051,Healthcare,Rural,Micro,Male,34.48,1,Medium,No,Yes,WhatsApp,6,No,18.18,Skills
+MSME_0052,Food,Semi-Urban,Micro,Male,26.33,8,High,Yes,Yes,E-commerce,9,No,-0.86,Skills
+MSME_0053,Education,Rural,Micro,Male,40.86,1,Medium,No,Yes,WhatsApp,7,Yes,23.8,Skills
+MSME_0054,Textile,Semi-Urban,Medium,Male,9.91,239,Low,Yes,No,Social Media,2,No,6.65,Culture
+MSME_0055,Manufacturing,Rural,Small,Female,54.62,38,Low,No,Yes,Multiple,8,No,-3.4,Finance
+MSME_0056,Education,Urban,Small,Female,50.1,45,High,Yes,Yes,E-commerce,9,Yes,-0.99,Skills
+MSME_0057,Retail,Semi-Urban,Micro,Male,31.23,6,Medium,No,No,None,7,No,13.78,Cybersecurity
+MSME_0058,Retail,Urban,Micro,Male,58.5,9,Low,No,Yes,WhatsApp,4,No,-3.34,Finance
+MSME_0059,Retail,Urban,Small,Male,7.43,10,Medium,No,Yes,WhatsApp,9,Yes,-6.03,Infrastructure
+MSME_0060,Retail,Semi-Urban,Micro,Female,14.66,7,Medium,Yes,No,WhatsApp,4,Yes,0.61,Skills
+MSME_0061,Manufacturing,Rural,Micro,Male,12.92,5,Medium,Yes,Yes,WhatsApp,4,Yes,2.1,Infrastructure
+MSME_0062,Retail,Rural,Micro,Male,30.97,8,High,No,Yes,E-commerce,9,Yes,-1.73,Finance
+MSME_0063,Food,Semi-Urban,Small,Male,10.7,32,Medium,No,Yes,E-commerce,8,No,0.46,Skills
+MSME_0064,Manufacturing,Urban,Micro,Male,31.64,4,Medium,Yes,No,WhatsApp,4,No,14.17,Skills
+MSME_0065,Retail,Urban,Micro,Male,45.71,4,Low,No,Yes,Social Media,8,No,7.57,Finance
+MSME_0066,Manufacturing,Semi-Urban,Small,Male,30.48,47,Low,No,No,WhatsApp,8,Yes,-0.16,Skills
+MSME_0067,Retail,Urban,Micro,Male,23.81,6,Low,Yes,No,Social Media,7,No,0.72,Finance
+MSME_0068,Food,Urban,Micro,Female,11.1,9,Low,No,Yes,Social Media,10,No,3.68,Infrastructure
+MSME_0069,Retail,Urban,Micro,Male,12.08,5,Medium,No,No,Multiple,6,No,4.26,Cybersecurity
+MSME_0070,Healthcare,Urban,Micro,Female,42.51,8,Medium,No,Yes,E-commerce,8,Yes,4.3,Finance
+MSME_0071,Food,Urban,Small,Female,32.06,30,Low,Yes,Yes,None,7,Yes,13.8,Finance
+MSME_0072,Retail,Urban,Micro,Male,19.62,2,High,No,No,WhatsApp,5,No,6.97,Culture
+MSME_0073,Retail,Urban,Micro,Male,15.63,6,Low,No,No,Multiple,4,No,7.26,Infrastructure
+MSME_0074,Food,Urban,Small,Male,5.96,38,Low,Yes,Yes,E-commerce,2,No,19.27,Finance
+MSME_0075,Services,Rural,Small,Male,10.56,28,Low,No,Yes,None,8,No,23.77,Skills
+MSME_0076,Services,Urban,Small,Female,63.23,42,Low,No,Yes,WhatsApp,9,No,-7.31,Finance
+MSME_0077,Food,Urban,Micro,Female,9.32,1,Low,No,Yes,Multiple,4,No,-10.79,Finance
+MSME_0078,Retail,Semi-Urban,Micro,Male,22.5,3,Medium,Yes,Yes,Multiple,4,No,1.51,Cybersecurity
+MSME_0079,Manufacturing,Urban,Medium,Male,36.76,219,Medium,No,Yes,Multiple,5,No,12.83,Culture
+MSME_0080,Retail,Rural,Small,Female,9.46,30,High,No,No,Social Media,2,No,8.76,Infrastructure
+MSME_0081,Textile,Semi-Urban,Micro,Female,22.44,3,Low,Yes,Yes,Social Media,7,Yes,15.54,Finance
+MSME_0082,Services,Urban,Micro,Female,35.26,9,Low,Yes,Yes,Social Media,5,No,1.08,Finance
+MSME_0083,Retail,Urban,Micro,Male,20.24,8,Low,No,No,Social Media,6,Yes,-14.57,Culture
+MSME_0084,Retail,Rural,Medium,Male,112.29,116,Medium,No,No,Multiple,4,Yes,-8.67,Finance
+MSME_0085,Retail,Rural,Micro,Female,7.38,9,Low,Yes,Yes,Social Media,8,No,10.65,Skills
+MSME_0086,Retail,Urban,Micro,Female,37.91,6,High,No,Yes,Social Media,8,No,15.62,Finance
+MSME_0087,Services,Semi-Urban,Micro,Male,18.11,7,Medium,Yes,Yes,Social Media,5,Yes,-14.07,Infrastructure
+MSME_0088,Services,Urban,Small,Male,31.92,29,Medium,No,Yes,Social Media,6,No,19.11,Finance
+MSME_0089,Textile,Rural,Small,Male,26.17,43,Medium,No,Yes,Social Media,3,No,9.65,Skills
+MSME_0090,Manufacturing,Urban,Micro,Male,12.94,5,Low,No,No,None,1,No,4.3,Culture
+MSME_0091,Retail,Rural,Small,Male,23.04,32,Low,Yes,Yes,E-commerce,9,No,-1.27,Infrastructure
+MSME_0092,Services,Semi-Urban,Medium,Female,6.59,247,Low,No,Yes,Social Media,9,No,20.91,Finance
+MSME_0093,Food,Semi-Urban,Micro,Male,28.85,3,Medium,Yes,Yes,WhatsApp,3,No,13.97,Infrastructure
+MSME_0094,Manufacturing,Semi-Urban,Micro,Female,24.02,5,Low,Yes,Yes,WhatsApp,4,No,9.91,Finance
+MSME_0095,Food,Urban,Micro,Male,29.46,1,Low,No,Yes,Social Media,7,No,-2.31,Skills
+MSME_0096,Manufacturing,Urban,Small,Female,37.9,32,High,No,No,None,2,Yes,21.14,Infrastructure
+MSME_0097,Manufacturing,Urban,Micro,Female,25.04,9,Low,Yes,Yes,None,3,No,5.3,Finance
+MSME_0098,Manufacturing,Urban,Small,Male,21.95,26,High,No,Yes,None,6,Yes,7.99,Skills
+MSME_0099,Retail,Semi-Urban,Small,Male,11.84,11,Medium,No,Yes,None,8,No,5.73,Infrastructure
+MSME_0100,Retail,Urban,Micro,Male,13.1,3,Low,Yes,No,Social Media,1,Yes,-2.66,Cybersecurity
+MSME_0101,Retail,Urban,Medium,Male,40.94,184,Low,No,Yes,Multiple,4,No,8.2,Skills
+MSME_0102,Services,Rural,Micro,Female,47.55,6,Low,No,Yes,Multiple,1,No,11.97,Finance
+MSME_0103,Retail,Rural,Micro,Female,17.41,4,Medium,No,No,Multiple,2,Yes,0.58,Skills
+MSME_0104,Manufacturing,Rural,Small,Male,20.65,18,Medium,No,Yes,Social Media,8,No,7.34,Skills
+MSME_0105,Education,Rural,Small,Male,11.67,26,Medium,No,Yes,Multiple,6,Yes,5.58,Skills
+MSME_0106,Retail,Urban,Micro,Male,40.6,2,High,Yes,Yes,Multiple,9,No,14.15,Skills
+MSME_0107,Manufacturing,Urban,Small,Female,29.94,45,Medium,No,Yes,Multiple,2,No,2.01,Infrastructure
+MSME_0108,Food,Semi-Urban,Medium,Male,64.38,68,Low,No,Yes,Social Media,3,No,7.27,Finance
+MSME_0109,Retail,Semi-Urban,Micro,Male,11.86,1,Low,Yes,No,None,9,No,9.37,Finance
+MSME_0110,Retail,Urban,Medium,Male,16.01,118,High,No,Yes,Multiple,9,Yes,1.78,Skills
+MSME_0111,Retail,Rural,Micro,Male,23.08,7,Low,No,Yes,None,6,No,-3.25,Skills
+MSME_0112,Retail,Urban,Micro,Male,29.6,2,Low,No,Yes,E-commerce,3,No,-1.63,Cybersecurity
+MSME_0113,Education,Urban,Micro,Female,17.65,5,Medium,Yes,Yes,Multiple,5,No,9.09,Skills
+MSME_0114,Food,Semi-Urban,Small,Male,11.9,16,Medium,Yes,Yes,WhatsApp,2,No,2.65,Culture
+MSME_0115,Services,Semi-Urban,Small,Male,34.08,26,High,No,No,E-commerce,7,No,2.51,Culture
+MSME_0116,Textile,Semi-Urban,Micro,Female,30.96,7,Medium,Yes,Yes,WhatsApp,10,No,11.04,Culture
+MSME_0117,Food,Urban,Micro,Female,11.59,4,Low,No,No,Multiple,8,Yes,15.19,Finance
+MSME_0118,Retail,Rural,Small,Male,45.3,49,High,Yes,Yes,Social Media,6,No,16.92,Cybersecurity
+MSME_0119,Textile,Urban,Micro,Male,40.53,4,Low,Yes,Yes,E-commerce,8,Yes,-1.13,Finance
+MSME_0120,Manufacturing,Urban,Small,Male,21.77,47,Low,Yes,Yes,None,2,No,14.23,Finance
+MSME_0121,Food,Rural,Small,Male,21.07,34,Medium,Yes,Yes,None,3,Yes,25.85,Skills
+MSME_0122,Textile,Rural,Micro,Male,28.01,5,Low,No,Yes,E-commerce,7,No,6.26,Finance
+MSME_0123,Retail,Rural,Medium,Male,11.98,207,Medium,No,Yes,Multiple,10,Yes,4.27,Finance
+MSME_0124,Retail,Rural,Micro,Male,20.45,4,Low,Yes,No,Multiple,1,No,2.18,Finance
+MSME_0125,Retail,Semi-Urban,Medium,Female,5.52,78,Medium,Yes,Yes,Social Media,7,No,-5.64,Finance
+MSME_0126,Manufacturing,Semi-Urban,Small,Male,33.98,18,Low,No,Yes,WhatsApp,6,No,13.42,Infrastructure
+MSME_0127,Food,Urban,Small,Female,7.87,13,Medium,Yes,Yes,Social Media,8,No,4.31,Finance
+MSME_0128,Textile,Urban,Micro,Male,49.5,3,High,No,Yes,WhatsApp,7,No,3.5,Skills
+MSME_0129,Retail,Urban,Small,Female,16.48,33,Low,No,Yes,E-commerce,4,No,11.87,Cybersecurity
+MSME_0130,Manufacturing,Urban,Micro,Female,17.69,5,Low,No,Yes,Multiple,3,No,12.79,Skills
+MSME_0131,Manufacturing,Semi-Urban,Micro,Female,13.78,2,Low,No,Yes,Multiple,3,No,-1.01,Infrastructure
+MSME_0132,Retail,Urban,Micro,Female,16.9,9,Low,No,No,Social Media,4,No,-0.77,Cybersecurity
+MSME_0133,Retail,Urban,Micro,Female,47.05,3,Medium,No,No,Social Media,9,No,-1.21,Finance
+MSME_0134,Retail,Urban,Micro,Male,4.51,2,Medium,Yes,Yes,E-commerce,9,Yes,26.14,Skills
+MSME_0135,Education,Semi-Urban,Small,Male,43.21,26,Low,Yes,Yes,E-commerce,2,No,19.77,Culture
+MSME_0136,Retail,Urban,Small,Male,24.6,39,Low,Yes,No,Social Media,5,Yes,12.07,Cybersecurity
+MSME_0137,Manufacturing,Rural,Micro,Female,9.74,8,Low,No,Yes,Multiple,1,No,1.25,Infrastructure
+MSME_0138,Services,Urban,Small,Female,10.54,20,Medium,No,Yes,Multiple,4,No,2.43,Finance
+MSME_0139,Manufacturing,Urban,Micro,Male,54.92,3,Low,No,Yes,WhatsApp,2,No,8.63,Cybersecurity
+MSME_0140,Healthcare,Semi-Urban,Small,Male,11.39,32,High,Yes,Yes,Multiple,8,Yes,27.09,Finance
+MSME_0141,Healthcare,Rural,Small,Male,10.05,26,Medium,No,Yes,WhatsApp,4,Yes,7.89,Skills
+MSME_0142,Retail,Urban,Micro,Female,39.74,1,Low,Yes,Yes,None,5,No,10.09,Skills
+MSME_0143,Manufacturing,Semi-Urban,Small,Male,24.61,24,Medium,Yes,Yes,WhatsApp,4,No,-20.49,Skills
+MSME_0144,Retail,Semi-Urban,Micro,Male,11.44,9,High,Yes,Yes,Social Media,5,No,7.58,Culture
+MSME_0145,Retail,Urban,Micro,Male,22.87,8,Medium,Yes,No,Multiple,5,No,-8.94,Culture
+MSME_0146,Retail,Rural,Small,Male,10.85,44,Low,No,Yes,WhatsApp,5,No,0.13,Infrastructure
+MSME_0147,Services,Semi-Urban,Micro,Female,38.88,6,Low,Yes,Yes,None,3,Yes,5.47,Finance
+MSME_0148,Manufacturing,Semi-Urban,Micro,Female,37.97,3,High,No,Yes,WhatsApp,7,No,1.98,Infrastructure
+MSME_0149,Retail,Rural,Micro,Female,27.64,4,Medium,No,No,Social Media,3,Yes,-1.36,Infrastructure
+MSME_0150,Retail,Rural,Small,Male,24.95,10,Medium,No,No,Social Media,2,No,-1.27,Skills
+MSME_0151,Education,Semi-Urban,Micro,Male,57.78,5,High,No,Yes,WhatsApp,3,Yes,2.89,Cybersecurity
+MSME_0152,Retail,Rural,Micro,Male,20.08,1,High,Yes,Yes,None,3,No,2.45,Culture
+MSME_0153,Retail,Semi-Urban,Small,Female,9.88,10,High,No,No,WhatsApp,8,Yes,5.2,Infrastructure
+MSME_0154,Manufacturing,Semi-Urban,Small,Male,26.3,19,Low,No,No,None,4,No,4.46,Finance
+MSME_0155,Healthcare,Semi-Urban,Micro,Male,70.22,7,Medium,Yes,Yes,None,3,Yes,17.79,Infrastructure
+MSME_0156,Retail,Semi-Urban,Micro,Male,10.93,6,Medium,No,Yes,None,10,No,-15.5,Cybersecurity
+MSME_0157,Services,Urban,Micro,Female,16.17,2,Medium,Yes,Yes,WhatsApp,5,No,7.45,Skills
+MSME_0158,Food,Rural,Micro,Male,25.79,2,Medium,Yes,No,Multiple,4,Yes,5.71,Culture
+MSME_0159,Retail,Rural,Micro,Female,19.45,7,Low,No,Yes,WhatsApp,9,No,3.66,Skills
+MSME_0160,Services,Urban,Small,Male,11.14,38,Medium,No,Yes,WhatsApp,8,No,-2.06,Infrastructure
+MSME_0161,Manufacturing,Rural,Small,Male,39.37,27,Medium,Yes,No,Social Media,7,Yes,3.5,Infrastructure
+MSME_0162,Services,Urban,Small,Male,80.8,17,Low,No,No,WhatsApp,8,Yes,-11.34,Infrastructure
+MSME_0163,Services,Urban,Micro,Male,22.59,6,Medium,No,No,Social Media,5,No,7.07,Culture
+MSME_0164,Manufacturing,Semi-Urban,Small,Male,11.68,40,Low,No,No,E-commerce,4,Yes,8.88,Finance
+MSME_0165,Retail,Urban,Micro,Male,7.93,2,Low,Yes,Yes,Social Media,7,Yes,-2.04,Finance
+MSME_0166,Food,Rural,Medium,Male,23.45,120,Low,No,Yes,WhatsApp,1,Yes,24.41,Infrastructure
+MSME_0167,Retail,Rural,Small,Female,38.95,45,Medium,Yes,Yes,None,6,No,3.8,Finance
+MSME_0168,Retail,Semi-Urban,Micro,Male,26.71,2,Medium,No,No,WhatsApp,8,No,5.44,Skills
+MSME_0169,Retail,Urban,Small,Female,20.06,47,Medium,Yes,Yes,Social Media,7,Yes,18.36,Finance
+MSME_0170,Manufacturing,Urban,Micro,Male,14.1,9,Medium,Yes,No,Social Media,2,No,26.42,Finance
+MSME_0171,Services,Semi-Urban,Small,Female,10.43,18,High,No,Yes,None,7,No,-6.23,Infrastructure
+MSME_0172,Retail,Rural,Micro,Male,33.14,8,Low,Yes,No,Social Media,6,Yes,-0.77,Infrastructure
+MSME_0173,Manufacturing,Semi-Urban,Micro,Male,34.75,3,Low,Yes,Yes,WhatsApp,5,Yes,3.97,Finance
+MSME_0174,Retail,Urban,Small,Male,7.95,44,High,Yes,Yes,E-commerce,4,No,-2.43,Finance
+MSME_0175,Services,Semi-Urban,Micro,Male,52.14,2,Low,No,No,None,1,No,13.46,Finance
+MSME_0176,Retail,Semi-Urban,Small,Male,28.34,14,High,Yes,Yes,E-commerce,2,No,-3.53,Skills
+MSME_0177,Services,Semi-Urban,Micro,Female,46.51,4,High,No,No,Multiple,7,No,17.67,Finance
+MSME_0178,Manufacturing,Urban,Small,Female,8.98,48,Medium,Yes,Yes,Social Media,10,No,11.24,Skills
+MSME_0179,Education,Semi-Urban,Small,Female,8.85,29,High,Yes,No,Social Media,3,Yes,16.64,Infrastructure
+MSME_0180,Retail,Semi-Urban,Micro,Female,18.37,9,Low,Yes,Yes,Social Media,5,No,-3.49,Infrastructure
+MSME_0181,Retail,Rural,Micro,Male,27.16,2,Low,No,Yes,Social Media,8,No,1.17,Finance
+MSME_0182,Retail,Urban,Micro,Male,59.02,6,Medium,Yes,No,Social Media,8,No,13.98,Infrastructure
+MSME_0183,Education,Semi-Urban,Micro,Male,30.68,7,Low,Yes,Yes,WhatsApp,6,No,12.17,Cybersecurity
+MSME_0184,Textile,Rural,Micro,Male,17.36,4,High,No,Yes,E-commerce,5,Yes,2.13,Skills
+MSME_0185,Retail,Urban,Small,Male,10.85,47,Low,No,Yes,None,2,No,3.55,Skills
+MSME_0186,Services,Rural,Medium,Male,42.01,104,Medium,Yes,Yes,WhatsApp,9,No,0.66,Infrastructure
+MSME_0187,Food,Semi-Urban,Small,Male,11.26,13,Medium,Yes,Yes,None,1,No,3.29,Finance
+MSME_0188,Manufacturing,Urban,Small,Male,53.36,24,Medium,No,No,WhatsApp,2,Yes,-4.65,Infrastructure
+MSME_0189,Manufacturing,Urban,Small,Female,16.93,33,Low,Yes,Yes,Social Media,1,No,-6.33,Culture
+MSME_0190,Retail,Semi-Urban,Small,Female,52.16,34,Low,Yes,Yes,E-commerce,4,Yes,15.05,Skills
+MSME_0191,Retail,Urban,Micro,Male,30.19,1,High,No,Yes,Social Media,4,Yes,2.95,Infrastructure
+MSME_0192,Textile,Semi-Urban,Medium,Female,18.5,184,Low,No,Yes,Social Media,5,Yes,16.51,Infrastructure
+MSME_0193,Education,Urban,Small,Female,14.71,40,High,No,Yes,WhatsApp,5,No,10.96,Finance
+MSME_0194,Services,Semi-Urban,Micro,Male,16.37,5,Medium,Yes,No,Multiple,8,Yes,8.12,Finance
+MSME_0195,Retail,Urban,Micro,Male,25.97,2,Medium,Yes,No,None,3,No,-2.1,Culture
+MSME_0196,Retail,Rural,Micro,Male,21.04,6,Medium,No,Yes,Social Media,6,Yes,-7.11,Cybersecurity
+MSME_0197,Services,Rural,Micro,Female,14.07,7,Low,Yes,Yes,Multiple,3,Yes,0.43,Culture
+MSME_0198,Textile,Rural,Small,Female,18.19,27,Medium,No,No,None,2,No,20.32,Cybersecurity
+MSME_0199,Textile,Semi-Urban,Micro,Male,21.06,2,High,No,Yes,E-commerce,8,Yes,13.89,Skills
+MSME_0200,Food,Urban,Micro,Male,5.6,1,Medium,Yes,Yes,Multiple,1,No,-0.5,Finance
+MSME_0201,Services,Semi-Urban,Medium,Male,26.44,245,High,No,Yes,WhatsApp,9,No,0.54,Skills
+MSME_0202,Retail,Urban,Micro,Male,11.16,7,Medium,No,Yes,Social Media,7,No,-4.29,Finance
+MSME_0203,Retail,Urban,Micro,Male,10.05,9,Low,No,No,E-commerce,10,No,-10.47,Culture
+MSME_0204,Textile,Urban,Micro,Female,7.3,3,Low,Yes,No,E-commerce,4,No,6.02,Cybersecurity
+MSME_0205,Services,Urban,Small,Female,6.85,48,High,Yes,Yes,E-commerce,3,No,22.25,Culture
+MSME_0206,Retail,Semi-Urban,Medium,Female,8.91,168,Low,No,Yes,E-commerce,6,Yes,22.38,Infrastructure
+MSME_0207,Retail,Semi-Urban,Micro,Female,13.13,2,High,Yes,No,Multiple,9,No,11.08,Finance
+MSME_0208,Services,Urban,Small,Female,64.84,15,High,No,No,Multiple,9,No,-1.03,Finance
+MSME_0209,Retail,Urban,Micro,Male,14.65,2,Low,Yes,Yes,Multiple,4,Yes,-9.49,Skills
+MSME_0210,Retail,Rural,Medium,Male,22.35,94,Low,No,Yes,Multiple,10,Yes,15.47,Infrastructure
+MSME_0211,Manufacturing,Urban,Small,Male,25.54,43,Medium,Yes,Yes,Multiple,5,Yes,9.47,Skills
+MSME_0212,Services,Urban,Small,Female,21.73,24,Low,No,No,Social Media,9,No,1.84,Cybersecurity
+MSME_0213,Services,Urban,Micro,Male,19.17,6,Medium,Yes,No,Social Media,2,No,0.17,Culture
+MSME_0214,Retail,Semi-Urban,Medium,Female,9.8,227,Medium,Yes,Yes,WhatsApp,2,No,11.0,Finance
+MSME_0215,Services,Semi-Urban,Small,Male,47.97,46,Medium,Yes,No,Multiple,5,No,-3.27,Finance
+MSME_0216,Retail,Urban,Micro,Male,59.4,2,Medium,No,Yes,E-commerce,1,No,7.39,Infrastructure
+MSME_0217,Retail,Urban,Small,Male,7.32,41,Low,Yes,Yes,None,8,No,-7.2,Finance
+MSME_0218,Services,Semi-Urban,Micro,Male,10.87,3,Medium,No,Yes,Social Media,5,Yes,27.29,Culture
+MSME_0219,Services,Semi-Urban,Small,Female,16.98,12,Low,No,Yes,Social Media,10,No,-1.87,Infrastructure
+MSME_0220,Food,Urban,Micro,Female,11.26,6,Low,Yes,Yes,None,2,No,11.48,Finance
+MSME_0221,Services,Rural,Small,Male,27.21,31,Medium,No,Yes,Social Media,9,No,-6.98,Skills
+MSME_0222,Manufacturing,Urban,Micro,Male,12.98,3,High,Yes,Yes,WhatsApp,2,No,3.37,Skills
+MSME_0223,Retail,Urban,Micro,Male,73.63,3,Low,No,Yes,Social Media,7,No,13.85,Culture
+MSME_0224,Manufacturing,Rural,Micro,Male,41.03,1,Medium,No,Yes,WhatsApp,8,Yes,16.01,Finance
+MSME_0225,Retail,Urban,Micro,Male,22.82,7,Medium,Yes,Yes,None,6,No,12.63,Culture
+MSME_0226,Retail,Semi-Urban,Micro,Female,37.2,8,Low,Yes,Yes,WhatsApp,7,No,3.62,Infrastructure
+MSME_0227,Healthcare,Urban,Micro,Male,39.0,2,Low,Yes,Yes,E-commerce,1,No,-1.66,Infrastructure
+MSME_0228,Manufacturing,Urban,Micro,Male,14.32,4,High,No,Yes,Social Media,4,Yes,-5.78,Finance
+MSME_0229,Textile,Rural,Micro,Male,12.31,7,Medium,Yes,No,Multiple,7,Yes,20.04,Infrastructure
+MSME_0230,Services,Urban,Micro,Male,21.05,8,Medium,No,No,WhatsApp,1,No,6.03,Infrastructure
+MSME_0231,Food,Rural,Small,Male,33.68,26,Medium,Yes,No,E-commerce,1,Yes,7.88,Skills
+MSME_0232,Manufacturing,Urban,Micro,Male,21.83,4,Low,No,Yes,None,6,Yes,16.65,Culture
+MSME_0233,Manufacturing,Urban,Medium,Male,7.8,183,Medium,Yes,Yes,Social Media,4,No,10.87,Infrastructure
+MSME_0234,Manufacturing,Urban,Small,Male,12.41,28,Medium,No,No,Multiple,3,No,3.73,Culture
+MSME_0235,Retail,Semi-Urban,Small,Male,19.21,14,Medium,No,Yes,E-commerce,5,No,12.44,Finance
+MSME_0236,Services,Urban,Micro,Male,19.19,9,Low,No,Yes,WhatsApp,9,No,-1.23,Culture
+MSME_0237,Retail,Rural,Small,Male,65.6,36,Low,Yes,Yes,Social Media,10,No,-10.51,Finance
+MSME_0238,Retail,Urban,Micro,Female,8.74,3,Low,Yes,No,Multiple,10,Yes,19.12,Culture
+MSME_0239,Services,Rural,Micro,Male,27.2,5,High,Yes,Yes,None,10,No,-0.39,Cybersecurity
+MSME_0240,Retail,Urban,Micro,Male,49.08,8,Medium,No,No,Social Media,3,No,1.96,Skills
+MSME_0241,Education,Rural,Small,Male,78.48,47,Medium,Yes,No,WhatsApp,5,No,2.84,Skills
+MSME_0242,Healthcare,Semi-Urban,Micro,Male,15.76,4,Low,No,Yes,Multiple,10,No,-1.02,Infrastructure
+MSME_0243,Education,Semi-Urban,Micro,Male,26.97,8,Low,Yes,No,None,5,No,16.01,Finance
+MSME_0244,Manufacturing,Rural,Medium,Female,28.27,236,Medium,No,Yes,None,9,No,8.74,Skills
+MSME_0245,Retail,Semi-Urban,Small,Female,22.59,44,Medium,No,No,WhatsApp,10,Yes,1.96,Skills
+MSME_0246,Education,Semi-Urban,Micro,Male,18.93,3,Medium,No,Yes,None,4,No,-7.76,Culture
+MSME_0247,Manufacturing,Urban,Micro,Male,26.09,4,Low,Yes,No,WhatsApp,1,No,8.04,Culture
+MSME_0248,Healthcare,Urban,Small,Male,4.4,46,Medium,Yes,Yes,Social Media,10,No,-19.51,Infrastructure
+MSME_0249,Healthcare,Rural,Micro,Female,30.24,8,Low,Yes,No,E-commerce,5,No,7.33,Infrastructure
+MSME_0250,Textile,Semi-Urban,Micro,Male,21.67,6,Low,Yes,Yes,Multiple,1,Yes,18.43,Infrastructure
+MSME_0251,Retail,Semi-Urban,Micro,Male,17.58,3,Medium,No,Yes,WhatsApp,6,No,5.65,Skills
+MSME_0252,Manufacturing,Urban,Medium,Male,68.59,105,Low,No,No,WhatsApp,10,No,17.06,Skills
+MSME_0253,Textile,Urban,Small,Male,13.4,34,Low,No,No,None,10,No,-7.29,Infrastructure
+MSME_0254,Retail,Urban,Small,Male,15.77,49,Medium,Yes,Yes,E-commerce,7,Yes,25.39,Cybersecurity
+MSME_0255,Retail,Semi-Urban,Small,Male,66.35,22,Medium,No,Yes,Multiple,1,No,15.97,Infrastructure
+MSME_0256,Manufacturing,Urban,Micro,Male,12.19,4,High,No,Yes,None,10,No,9.76,Infrastructure
+MSME_0257,Education,Urban,Micro,Female,14.44,6,Medium,No,No,Social Media,4,No,-0.98,Culture
+MSME_0258,Services,Urban,Micro,Male,18.39,1,Low,Yes,No,Multiple,9,No,-2.65,Skills
+MSME_0259,Manufacturing,Urban,Micro,Male,33.26,4,Low,No,No,None,1,No,4.29,Infrastructure
+MSME_0260,Retail,Semi-Urban,Micro,Female,22.75,8,High,No,Yes,Multiple,9,No,17.03,Skills
+MSME_0261,Services,Urban,Small,Male,9.25,44,Medium,No,Yes,None,8,No,-8.16,Finance
+MSME_0262,Healthcare,Semi-Urban,Small,Male,14.6,26,Medium,No,Yes,Multiple,5,No,5.1,Infrastructure
+MSME_0263,Retail,Urban,Small,Male,13.95,11,Low,Yes,No,Social Media,6,No,12.34,Infrastructure
+MSME_0264,Manufacturing,Urban,Micro,Male,19.18,9,Medium,Yes,Yes,WhatsApp,7,No,14.29,Skills
+MSME_0265,Textile,Urban,Small,Female,25.93,22,Low,No,No,Multiple,4,No,12.31,Infrastructure
+MSME_0266,Services,Urban,Small,Male,25.81,11,Medium,No,Yes,Social Media,6,No,-9.18,Infrastructure
+MSME_0267,Services,Urban,Micro,Male,6.92,4,High,Yes,Yes,Social Media,7,Yes,16.32,Culture
+MSME_0268,Services,Urban,Small,Male,38.03,37,High,No,Yes,None,6,No,5.67,Culture
+MSME_0269,Manufacturing,Semi-Urban,Micro,Male,23.37,6,Medium,No,Yes,Multiple,6,No,-5.86,Skills
+MSME_0270,Retail,Urban,Micro,Female,46.1,7,Medium,No,Yes,Social Media,2,No,4.76,Cybersecurity
+MSME_0271,Food,Semi-Urban,Micro,Male,26.22,3,High,Yes,Yes,Multiple,5,Yes,-14.59,Infrastructure
+MSME_0272,Food,Rural,Micro,Male,38.89,3,Medium,No,Yes,None,3,Yes,10.78,Culture
+MSME_0273,Textile,Semi-Urban,Micro,Female,26.57,8,Low,No,No,E-commerce,7,Yes,3.72,Infrastructure
+MSME_0274,Education,Urban,Small,Male,45.05,14,Medium,No,Yes,Multiple,4,Yes,-7.7,Finance
+MSME_0275,Manufacturing,Urban,Medium,Female,27.48,133,Low,No,Yes,WhatsApp,1,No,2.1,Finance
+MSME_0276,Manufacturing,Urban,Small,Female,18.94,48,Medium,No,Yes,Social Media,6,Yes,-2.07,Infrastructure
+MSME_0277,Food,Urban,Small,Female,78.53,48,Medium,No,Yes,Social Media,6,Yes,-1.44,Skills
+MSME_0278,Services,Rural,Micro,Male,34.24,9,Medium,Yes,No,E-commerce,7,Yes,-17.61,Infrastructure
+MSME_0279,Services,Urban,Small,Male,28.34,21,Low,No,Yes,E-commerce,8,No,-11.72,Skills
+MSME_0280,Food,Urban,Micro,Female,9.34,8,Low,No,No,Multiple,3,No,2.7,Skills
+MSME_0281,Textile,Semi-Urban,Micro,Male,9.27,1,Medium,Yes,Yes,None,6,Yes,0.98,Finance
+MSME_0282,Retail,Semi-Urban,Micro,Male,23.94,9,High,No,Yes,E-commerce,10,No,14.74,Infrastructure
+MSME_0283,Manufacturing,Semi-Urban,Micro,Female,21.92,8,Medium,No,Yes,None,2,No,-1.32,Finance
+MSME_0284,Retail,Urban,Micro,Female,13.89,6,Low,No,Yes,Social Media,9,Yes,-0.27,Infrastructure
+MSME_0285,Manufacturing,Urban,Micro,Male,21.86,3,High,Yes,Yes,Social Media,2,No,0.2,Skills
+MSME_0286,Retail,Semi-Urban,Micro,Male,52.1,3,High,No,No,Multiple,3,Yes,3.03,Culture
+MSME_0287,Manufacturing,Urban,Medium,Male,30.49,169,Low,Yes,Yes,Social Media,10,No,5.91,Finance
+MSME_0288,Manufacturing,Urban,Micro,Female,10.13,5,Low,Yes,Yes,Social Media,2,Yes,0.94,Finance
+MSME_0289,Retail,Urban,Micro,Female,18.79,7,Medium,No,Yes,None,9,No,10.71,Infrastructure
+MSME_0290,Manufacturing,Urban,Micro,Male,12.39,5,High,Yes,Yes,WhatsApp,1,Yes,28.0,Infrastructure
+MSME_0291,Retail,Urban,Small,Male,15.92,19,High,No,Yes,Multiple,5,No,-3.25,Finance
+MSME_0292,Retail,Urban,Micro,Female,15.67,4,High,Yes,Yes,Social Media,1,No,8.92,Cybersecurity
+MSME_0293,Food,Semi-Urban,Micro,Male,15.08,2,Medium,Yes,Yes,Social Media,5,Yes,5.3,Finance
+MSME_0294,Manufacturing,Semi-Urban,Micro,Male,9.46,3,Medium,Yes,Yes,WhatsApp,8,No,15.47,Skills
+MSME_0295,Retail,Rural,Micro,Female,18.6,8,Low,No,No,E-commerce,8,No,7.03,Finance
+MSME_0296,Manufacturing,Urban,Micro,Male,14.35,7,Low,No,No,WhatsApp,8,No,-2.26,Skills
+MSME_0297,Food,Urban,Micro,Male,3.46,2,Medium,No,Yes,E-commerce,2,Yes,-6.65,Skills
+MSME_0298,Retail,Urban,Micro,Male,68.84,6,Medium,Yes,Yes,Multiple,8,Yes,11.1,Finance
+MSME_0299,Services,Semi-Urban,Micro,Male,38.6,9,Medium,Yes,No,Multiple,5,No,-5.84,Culture
+MSME_0300,Retail,Semi-Urban,Micro,Female,16.03,4,Medium,No,Yes,Social Media,1,No,16.84,Skills
+MSME_0301,Retail,Urban,Small,Male,20.31,43,Low,Yes,Yes,WhatsApp,7,No,10.53,Infrastructure
+MSME_0302,Manufacturing,Rural,Micro,Other,9.94,2,Medium,Yes,Yes,E-commerce,6,Yes,5.87,Finance
+MSME_0303,Manufacturing,Urban,Micro,Male,55.56,9,Low,No,Yes,Multiple,5,No,-8.12,Skills
+MSME_0304,Services,Semi-Urban,Micro,Male,62.7,7,Medium,Yes,Yes,Multiple,1,No,11.75,Finance
+MSME_0305,Services,Semi-Urban,Medium,Male,22.07,88,Medium,No,No,Social Media,1,No,21.17,Culture
+MSME_0306,Healthcare,Rural,Micro,Male,37.12,1,Medium,No,No,None,6,No,0.75,Infrastructure
+MSME_0307,Manufacturing,Semi-Urban,Micro,Male,22.31,6,High,Yes,No,WhatsApp,10,Yes,-2.42,Culture
+MSME_0308,Retail,Rural,Small,Male,9.01,32,Low,Yes,No,Social Media,7,Yes,4.08,Skills
+MSME_0309,Food,Urban,Micro,Male,15.69,6,Medium,Yes,Yes,Social Media,10,Yes,9.67,Culture
+MSME_0310,Retail,Rural,Micro,Male,21.74,6,Low,No,Yes,WhatsApp,10,No,-0.31,Infrastructure
+MSME_0311,Manufacturing,Urban,Micro,Female,15.29,2,Medium,No,No,WhatsApp,1,Yes,13.99,Finance
+MSME_0312,Retail,Rural,Small,Female,17.62,31,High,Yes,No,Social Media,9,No,24.11,Finance
+MSME_0313,Retail,Semi-Urban,Micro,Female,19.01,4,Medium,Yes,Yes,None,4,No,8.3,Skills
+MSME_0314,Healthcare,Rural,Small,Male,19.13,34,High,No,No,Social Media,5,No,1.75,Infrastructure
+MSME_0315,Food,Urban,Medium,Male,20.73,128,Low,No,Yes,E-commerce,2,No,9.4,Finance
+MSME_0316,Services,Semi-Urban,Micro,Female,10.63,1,High,Yes,Yes,WhatsApp,10,Yes,16.77,Infrastructure
+MSME_0317,Manufacturing,Semi-Urban,Micro,Male,13.06,8,Low,Yes,Yes,Social Media,8,No,6.6,Skills
+MSME_0318,Retail,Semi-Urban,Micro,Male,9.29,5,High,Yes,Yes,WhatsApp,2,No,9.85,Skills
+MSME_0319,Retail,Urban,Micro,Female,36.11,1,Low,No,Yes,Social Media,3,No,12.05,Finance
+MSME_0320,Retail,Urban,Micro,Female,5.68,4,Low,No,Yes,E-commerce,9,No,-3.75,Infrastructure
+MSME_0321,Manufacturing,Urban,Medium,Male,40.13,82,Medium,Yes,Yes,Social Media,2,No,9.59,Finance
+MSME_0322,Services,Urban,Small,Male,46.15,31,High,No,Yes,E-commerce,6,No,-8.42,Finance
+MSME_0323,Services,Rural,Small,Female,16.75,14,Low,Yes,Yes,Social Media,4,Yes,-1.58,Infrastructure
+MSME_0324,Retail,Urban,Micro,Male,4.21,7,Low,Yes,No,None,7,No,16.46,Skills
+MSME_0325,Healthcare,Rural,Small,Female,16.17,27,High,Yes,Yes,None,6,Yes,13.71,Skills
+MSME_0326,Services,Urban,Medium,Female,19.33,215,Low,No,Yes,Social Media,10,No,2.3,Finance
+MSME_0327,Manufacturing,Urban,Small,Female,10.95,46,Low,No,Yes,WhatsApp,9,No,22.06,Skills
+MSME_0328,Services,Semi-Urban,Micro,Male,14.74,3,Medium,No,Yes,Social Media,9,No,-8.1,Finance
+MSME_0329,Manufacturing,Semi-Urban,Small,Male,50.31,40,Low,Yes,No,E-commerce,10,No,2.95,Skills
+MSME_0330,Retail,Urban,Micro,Female,29.93,2,High,Yes,Yes,Social Media,4,No,7.75,Skills
+MSME_0331,Manufacturing,Semi-Urban,Micro,Male,11.53,7,Medium,Yes,No,E-commerce,1,No,-23.08,Skills
+MSME_0332,Food,Semi-Urban,Micro,Female,7.7,1,Medium,No,Yes,E-commerce,2,No,3.42,Cybersecurity
+MSME_0333,Retail,Urban,Small,Male,16.51,25,High,Yes,Yes,Multiple,8,No,-6.24,Skills
+MSME_0334,Retail,Rural,Small,Male,17.67,47,Medium,No,Yes,E-commerce,10,No,-6.02,Skills
+MSME_0335,Retail,Rural,Micro,Female,27.05,3,Low,Yes,Yes,E-commerce,8,Yes,2.28,Skills
+MSME_0336,Retail,Semi-Urban,Micro,Female,14.57,2,Low,Yes,Yes,WhatsApp,2,No,-13.26,Finance
+MSME_0337,Textile,Urban,Micro,Female,27.3,2,Medium,No,Yes,Multiple,4,Yes,-3.08,Culture
+MSME_0338,Services,Semi-Urban,Micro,Female,64.14,9,Low,Yes,Yes,None,1,Yes,-13.02,Infrastructure
+MSME_0339,Manufacturing,Urban,Micro,Male,32.76,5,High,Yes,Yes,Social Media,7,No,6.24,Finance
+MSME_0340,Retail,Urban,Micro,Female,19.51,7,Medium,Yes,No,Multiple,4,No,6.04,Culture
+MSME_0341,Manufacturing,Urban,Small,Female,18.0,37,Low,No,Yes,WhatsApp,8,Yes,1.51,Finance
+MSME_0342,Manufacturing,Urban,Micro,Male,16.22,5,Medium,No,Yes,Multiple,9,Yes,14.96,Cybersecurity
+MSME_0343,Retail,Rural,Micro,Male,40.79,7,Medium,Yes,Yes,Multiple,9,Yes,2.04,Culture
+MSME_0344,Manufacturing,Semi-Urban,Micro,Male,13.79,4,High,No,Yes,Social Media,3,No,4.77,Infrastructure
+MSME_0345,Manufacturing,Semi-Urban,Medium,Male,20.64,73,High,Yes,Yes,None,5,Yes,-4.06,Finance
+MSME_0346,Services,Urban,Small,Female,20.71,36,Medium,Yes,No,Social Media,6,Yes,-18.03,Finance
+MSME_0347,Services,Urban,Small,Male,14.86,39,Medium,Yes,No,Social Media,6,Yes,3.55,Finance
+MSME_0348,Retail,Urban,Micro,Male,8.82,7,Medium,No,Yes,Social Media,10,No,2.24,Finance
+MSME_0349,Manufacturing,Rural,Micro,Male,24.38,5,Medium,Yes,Yes,None,8,No,22.1,Skills
+MSME_0350,Services,Urban,Micro,Male,19.36,6,Low,Yes,Yes,Social Media,6,Yes,11.67,Cybersecurity
+MSME_0351,Manufacturing,Rural,Small,Male,27.12,14,Low,Yes,Yes,Social Media,6,No,0.87,Skills
+MSME_0352,Textile,Semi-Urban,Medium,Male,14.58,102,Medium,Yes,Yes,None,4,Yes,6.42,Infrastructure
+MSME_0353,Services,Urban,Small,Female,41.78,24,Low,No,Yes,Social Media,7,No,14.07,Infrastructure
+MSME_0354,Retail,Semi-Urban,Small,Male,11.87,41,Low,Yes,Yes,Social Media,8,No,10.17,Culture
+MSME_0355,Retail,Urban,Small,Male,56.1,35,Medium,Yes,No,Social Media,3,Yes,21.69,Finance
+MSME_0356,Services,Rural,Micro,Male,7.04,3,Low,No,Yes,WhatsApp,7,Yes,-2.89,Skills
+MSME_0357,Retail,Rural,Medium,Female,26.07,186,Medium,Yes,Yes,WhatsApp,3,No,14.75,Culture
+MSME_0358,Manufacturing,Urban,Micro,Male,26.72,6,Medium,No,No,Social Media,8,Yes,0.77,Culture
+MSME_0359,Education,Urban,Micro,Female,12.46,3,High,No,Yes,Multiple,1,No,6.94,Cybersecurity
+MSME_0360,Manufacturing,Semi-Urban,Micro,Female,25.91,7,Medium,Yes,No,None,1,No,-0.58,Infrastructure
+MSME_0361,Manufacturing,Rural,Micro,Female,43.28,4,Low,No,Yes,WhatsApp,6,Yes,3.58,Finance
+MSME_0362,Services,Urban,Micro,Male,5.31,3,Medium,Yes,No,WhatsApp,10,No,7.12,Skills
+MSME_0363,Manufacturing,Semi-Urban,Micro,Female,27.16,8,High,No,No,WhatsApp,9,No,10.93,Finance
+MSME_0364,Manufacturing,Semi-Urban,Micro,Male,4.5,4,High,Yes,Yes,E-commerce,4,No,5.61,Infrastructure
+MSME_0365,Education,Semi-Urban,Micro,Female,11.25,1,Medium,Yes,No,Social Media,6,Yes,-19.86,Infrastructure
+MSME_0366,Manufacturing,Urban,Micro,Male,53.38,6,Low,No,Yes,Social Media,5,No,4.23,Infrastructure
+MSME_0367,Healthcare,Semi-Urban,Micro,Male,14.17,1,High,No,No,Multiple,1,No,19.7,Cybersecurity
+MSME_0368,Education,Rural,Micro,Male,9.93,5,Low,No,Yes,Social Media,6,No,4.15,Infrastructure
+MSME_0369,Retail,Urban,Micro,Male,17.84,7,Medium,No,Yes,WhatsApp,9,No,19.98,Skills
+MSME_0370,Retail,Urban,Small,Female,69.46,40,Medium,Yes,Yes,Multiple,3,Yes,3.8,Finance
+MSME_0371,Retail,Rural,Small,Male,6.69,47,Low,Yes,No,None,3,No,-10.72,Culture
+MSME_0372,Retail,Urban,Small,Male,10.69,11,Low,Yes,Yes,WhatsApp,2,No,0.67,Finance
+MSME_0373,Retail,Rural,Small,Male,49.33,36,Low,No,No,None,4,No,-0.58,Finance
+MSME_0374,Services,Urban,Micro,Female,61.23,4,Medium,Yes,No,Social Media,10,No,2.7,Finance
+MSME_0375,Retail,Urban,Small,Female,18.88,20,High,No,Yes,None,3,Yes,-6.85,Skills
+MSME_0376,Retail,Rural,Micro,Female,9.55,2,Low,Yes,No,WhatsApp,2,No,4.91,Finance
+MSME_0377,Food,Urban,Micro,Female,70.63,1,High,Yes,No,Multiple,1,No,1.72,Cybersecurity
+MSME_0378,Retail,Semi-Urban,Small,Male,52.28,44,Low,Yes,Yes,Multiple,3,No,17.88,Cybersecurity
+MSME_0379,Food,Urban,Micro,Male,30.19,3,Medium,No,Yes,Multiple,10,No,-7.1,Cybersecurity
+MSME_0380,Retail,Semi-Urban,Small,Female,12.34,40,Low,No,Yes,Multiple,6,No,7.46,Finance
+MSME_0381,Retail,Urban,Small,Male,19.5,37,High,No,Yes,E-commerce,9,No,9.11,Cybersecurity
+MSME_0382,Services,Urban,Small,Male,18.24,48,Medium,Yes,Yes,WhatsApp,5,No,12.75,Cybersecurity
+MSME_0383,Services,Rural,Medium,Male,24.5,178,Medium,No,Yes,WhatsApp,3,No,1.36,Cybersecurity
+MSME_0384,Textile,Urban,Micro,Male,47.97,9,High,Yes,Yes,None,5,Yes,7.21,Infrastructure
+MSME_0385,Services,Semi-Urban,Micro,Male,34.04,6,Medium,No,Yes,Multiple,5,No,8.53,Infrastructure
+MSME_0386,Food,Urban,Micro,Female,10.52,4,High,No,Yes,Social Media,5,No,-11.48,Finance
+MSME_0387,Retail,Semi-Urban,Micro,Male,45.87,3,Medium,Yes,No,Multiple,7,No,1.72,Culture
+MSME_0388,Retail,Urban,Small,Male,24.24,11,High,No,No,Multiple,5,No,4.67,Finance
+MSME_0389,Food,Rural,Small,Male,30.33,27,Medium,No,Yes,Multiple,7,No,5.85,Skills
+MSME_0390,Food,Urban,Small,Female,48.42,19,Low,Yes,No,Multiple,9,Yes,5.72,Cybersecurity
+MSME_0391,Healthcare,Urban,Micro,Male,10.31,5,Medium,No,No,Social Media,5,No,9.38,Skills
+MSME_0392,Manufacturing,Urban,Micro,Female,19.66,9,Low,Yes,No,Social Media,2,No,24.38,Finance
+MSME_0393,Manufacturing,Urban,Micro,Female,14.6,2,Medium,Yes,Yes,Social Media,5,No,-0.95,Cybersecurity
+MSME_0394,Food,Semi-Urban,Micro,Male,7.84,2,Medium,Yes,Yes,Social Media,8,Yes,8.81,Cybersecurity
+MSME_0395,Retail,Urban,Small,Female,24.73,47,Medium,Yes,No,E-commerce,4,No,18.01,Finance
+MSME_0396,Education,Rural,Micro,Other,90.64,2,Low,No,No,Multiple,2,Yes,-12.99,Culture
+MSME_0397,Textile,Urban,Micro,Female,6.66,4,Low,Yes,No,Multiple,10,No,7.68,Skills
+MSME_0398,Manufacturing,Urban,Micro,Female,19.7,6,Medium,No,No,E-commerce,3,No,-11.8,Skills
+MSME_0399,Food,Semi-Urban,Small,Male,29.5,30,High,Yes,Yes,Social Media,9,No,26.86,Finance
+MSME_0400,Food,Semi-Urban,Small,Male,21.62,15,Low,No,Yes,Social Media,9,No,10.22,Finance
+MSME_0401,Retail,Urban,Micro,Male,18.77,1,Medium,No,Yes,Social Media,8,No,8.87,Finance
+MSME_0402,Education,Urban,Micro,Male,9.21,3,Medium,No,Yes,WhatsApp,8,No,-13.73,Finance
+MSME_0403,Manufacturing,Urban,Micro,Other,23.1,5,Medium,Yes,No,E-commerce,8,No,-0.04,Cybersecurity
+MSME_0404,Food,Semi-Urban,Micro,Male,12.76,5,Low,Yes,Yes,Social Media,8,Yes,0.0,Infrastructure
+MSME_0405,Retail,Semi-Urban,Small,Female,5.4,35,Medium,Yes,Yes,WhatsApp,8,No,22.66,Culture
+MSME_0406,Textile,Urban,Small,Female,41.13,47,Low,No,No,Social Media,1,No,12.29,Infrastructure
+MSME_0407,Manufacturing,Rural,Micro,Female,35.7,8,High,No,Yes,E-commerce,6,Yes,-11.53,Finance
+MSME_0408,Retail,Rural,Micro,Other,20.72,5,Low,Yes,No,WhatsApp,9,Yes,9.7,Cybersecurity
+MSME_0409,Education,Semi-Urban,Medium,Male,23.04,64,Low,Yes,No,WhatsApp,8,No,-10.03,Culture
+MSME_0410,Retail,Rural,Micro,Male,38.27,1,Low,No,Yes,WhatsApp,3,Yes,-11.29,Skills
+MSME_0411,Retail,Urban,Small,Male,22.98,25,Low,Yes,Yes,Multiple,1,Yes,9.53,Finance
+MSME_0412,Healthcare,Urban,Micro,Male,34.55,5,Medium,No,Yes,Social Media,2,No,12.45,Infrastructure
+MSME_0413,Healthcare,Urban,Micro,Male,16.8,3,Low,No,Yes,E-commerce,2,No,9.59,Infrastructure
+MSME_0414,Manufacturing,Urban,Micro,Male,44.13,4,Low,No,Yes,None,7,No,23.8,Culture
+MSME_0415,Services,Semi-Urban,Micro,Female,24.35,8,Medium,Yes,Yes,E-commerce,6,Yes,8.69,Finance
+MSME_0416,Manufacturing,Rural,Medium,Male,22.57,104,Low,Yes,No,Multiple,2,Yes,6.7,Finance
+MSME_0417,Retail,Urban,Micro,Male,9.37,5,Low,No,Yes,WhatsApp,8,No,-7.16,Infrastructure
+MSME_0418,Retail,Urban,Micro,Female,23.86,2,High,No,No,WhatsApp,9,Yes,13.58,Infrastructure
+MSME_0419,Services,Urban,Micro,Male,12.19,6,Medium,Yes,Yes,Social Media,7,No,-11.51,Finance
+MSME_0420,Food,Rural,Micro,Male,13.69,6,High,Yes,Yes,E-commerce,4,Yes,25.2,Skills
+MSME_0421,Food,Urban,Micro,Female,12.31,6,High,No,No,Social Media,1,No,13.71,Infrastructure
+MSME_0422,Food,Semi-Urban,Micro,Male,10.59,9,Medium,No,Yes,Social Media,4,No,32.9,Infrastructure
+MSME_0423,Retail,Urban,Small,Female,71.87,20,Low,No,Yes,E-commerce,4,Yes,8.89,Skills
+MSME_0424,Manufacturing,Urban,Micro,Male,44.65,8,Medium,No,No,E-commerce,8,No,14.2,Skills
+MSME_0425,Retail,Rural,Micro,Female,63.58,8,High,Yes,No,Social Media,4,Yes,2.23,Culture
+MSME_0426,Manufacturing,Rural,Medium,Male,9.64,146,Medium,Yes,No,None,4,No,4.57,Cybersecurity
+MSME_0427,Manufacturing,Urban,Micro,Male,20.96,5,Medium,No,Yes,E-commerce,2,No,-5.52,Finance
+MSME_0428,Textile,Rural,Medium,Male,9.24,248,Low,No,Yes,Social Media,10,No,-9.48,Finance
+MSME_0429,Manufacturing,Semi-Urban,Micro,Female,13.23,6,High,Yes,No,WhatsApp,7,No,6.89,Cybersecurity
+MSME_0430,Retail,Rural,Small,Male,11.58,30,Medium,Yes,No,None,4,No,4.51,Skills
+MSME_0431,Retail,Urban,Small,Male,42.26,17,High,No,Yes,E-commerce,6,Yes,-5.76,Infrastructure
+MSME_0432,Food,Semi-Urban,Small,Other,15.84,30,Low,Yes,No,WhatsApp,3,Yes,-3.99,Infrastructure
+MSME_0433,Services,Urban,Medium,Female,38.13,241,Low,Yes,Yes,WhatsApp,7,No,5.32,Finance
+MSME_0434,Retail,Semi-Urban,Micro,Male,28.86,8,Low,No,Yes,E-commerce,6,No,-5.93,Infrastructure
+MSME_0435,Retail,Urban,Medium,Female,80.01,69,Medium,No,Yes,Multiple,3,Yes,8.57,Infrastructure
+MSME_0436,Services,Urban,Micro,Male,8.27,8,Low,No,Yes,None,4,Yes,-5.62,Infrastructure
+MSME_0437,Retail,Urban,Micro,Male,42.76,2,Low,Yes,Yes,Social Media,10,No,7.56,Finance
+MSME_0438,Food,Semi-Urban,Micro,Male,39.96,9,High,No,Yes,WhatsApp,5,No,-6.51,Cybersecurity
+MSME_0439,Services,Urban,Micro,Female,11.2,9,Low,No,Yes,Multiple,9,No,-6.47,Skills
+MSME_0440,Retail,Semi-Urban,Micro,Female,36.76,6,High,No,No,Social Media,6,No,-18.62,Infrastructure
+MSME_0441,Retail,Rural,Micro,Male,24.57,4,Low,No,No,Multiple,4,No,3.4,Culture
+MSME_0442,Healthcare,Urban,Micro,Male,17.52,4,High,Yes,Yes,Multiple,7,Yes,19.54,Skills
+MSME_0443,Manufacturing,Semi-Urban,Small,Male,12.25,46,Medium,Yes,No,Social Media,2,Yes,18.97,Culture
+MSME_0444,Manufacturing,Urban,Small,Other,13.05,31,High,Yes,Yes,Multiple,4,Yes,8.24,Cybersecurity
+MSME_0445,Food,Rural,Micro,Other,68.71,7,High,Yes,Yes,WhatsApp,5,No,-15.01,Skills
+MSME_0446,Education,Urban,Micro,Male,20.09,7,Low,No,No,Multiple,4,No,13.44,Skills
+MSME_0447,Healthcare,Semi-Urban,Micro,Female,32.11,9,Low,No,Yes,WhatsApp,4,No,7.26,Cybersecurity
+MSME_0448,Food,Rural,Micro,Female,12.5,8,Low,No,Yes,WhatsApp,9,Yes,0.93,Finance
+MSME_0449,Manufacturing,Rural,Micro,Male,12.58,6,Medium,No,Yes,E-commerce,2,No,17.07,Finance
+MSME_0450,Retail,Semi-Urban,Micro,Male,38.44,6,High,Yes,No,None,6,No,11.15,Cybersecurity
+MSME_0451,Food,Urban,Micro,Male,8.94,5,Medium,Yes,Yes,Social Media,8,No,24.62,Culture
+MSME_0452,Manufacturing,Semi-Urban,Medium,Female,15.66,122,Medium,Yes,No,E-commerce,8,Yes,-9.06,Cybersecurity
+MSME_0453,Manufacturing,Rural,Micro,Female,20.5,9,Low,Yes,Yes,Social Media,7,No,-8.27,Finance
+MSME_0454,Education,Semi-Urban,Micro,Male,21.47,8,High,Yes,No,WhatsApp,10,Yes,-6.59,Finance
+MSME_0455,Retail,Urban,Micro,Female,18.04,3,High,No,No,WhatsApp,4,No,2.15,Finance
+MSME_0456,Manufacturing,Rural,Micro,Male,25.47,1,Low,No,No,WhatsApp,7,No,20.88,Infrastructure
+MSME_0457,Retail,Semi-Urban,Micro,Male,30.44,8,Medium,Yes,Yes,WhatsApp,10,Yes,-1.24,Infrastructure
+MSME_0458,Manufacturing,Semi-Urban,Small,Female,31.21,32,Low,Yes,Yes,Social Media,6,No,-1.02,Skills
+MSME_0459,Retail,Urban,Micro,Female,11.12,5,Medium,No,No,Social Media,6,Yes,9.17,Finance
+MSME_0460,Retail,Semi-Urban,Micro,Male,16.94,7,Medium,Yes,Yes,Social Media,2,No,13.43,Infrastructure
+MSME_0461,Retail,Urban,Medium,Male,41.13,91,Low,No,Yes,WhatsApp,8,Yes,-17.37,Infrastructure
+MSME_0462,Services,Semi-Urban,Small,Male,34.36,45,Medium,No,Yes,Multiple,8,No,15.4,Finance
+MSME_0463,Services,Urban,Small,Male,8.81,36,Low,No,No,Social Media,7,No,-1.55,Cybersecurity
+MSME_0464,Manufacturing,Semi-Urban,Micro,Male,24.8,2,Medium,Yes,Yes,Multiple,9,No,3.98,Finance
+MSME_0465,Healthcare,Rural,Small,Male,6.13,34,Medium,No,Yes,None,8,No,19.18,Infrastructure
+MSME_0466,Manufacturing,Urban,Micro,Female,20.66,9,Low,No,Yes,E-commerce,9,No,2.84,Culture
+MSME_0467,Retail,Rural,Micro,Male,62.72,5,Medium,No,Yes,E-commerce,9,Yes,-10.32,Infrastructure
+MSME_0468,Textile,Urban,Micro,Female,11.37,1,Medium,Yes,No,Multiple,6,No,-9.74,Finance
+MSME_0469,Retail,Rural,Micro,Female,12.18,7,Low,Yes,Yes,Social Media,2,No,4.71,Skills
+MSME_0470,Healthcare,Semi-Urban,Micro,Male,31.77,4,Low,No,Yes,E-commerce,7,No,1.66,Culture
+MSME_0471,Retail,Semi-Urban,Micro,Male,7.96,9,Medium,No,No,None,3,No,5.59,Finance
+MSME_0472,Healthcare,Semi-Urban,Medium,Female,13.74,231,High,No,No,E-commerce,7,No,0.99,Infrastructure
+MSME_0473,Retail,Rural,Medium,Male,28.73,174,Low,No,Yes,Multiple,9,No,17.41,Cybersecurity
+MSME_0474,Textile,Urban,Small,Female,13.73,12,Low,No,No,Social Media,10,No,5.25,Cybersecurity
+MSME_0475,Manufacturing,Urban,Micro,Female,17.43,6,Low,Yes,No,None,10,No,-12.63,Skills
+MSME_0476,Healthcare,Semi-Urban,Small,Female,31.39,15,Medium,No,No,E-commerce,2,Yes,13.17,Culture
+MSME_0477,Retail,Rural,Micro,Female,25.87,5,Low,No,Yes,WhatsApp,6,No,24.06,Cybersecurity
+MSME_0478,Manufacturing,Semi-Urban,Small,Male,23.57,11,Low,No,Yes,WhatsApp,6,No,6.55,Skills
+MSME_0479,Healthcare,Semi-Urban,Micro,Male,16.39,2,Medium,No,No,E-commerce,9,No,7.33,Finance
+MSME_0480,Manufacturing,Urban,Small,Male,25.08,32,Medium,Yes,No,Multiple,9,No,-2.8,Finance
+MSME_0481,Services,Rural,Micro,Male,18.65,2,Low,No,Yes,WhatsApp,5,Yes,2.58,Finance
+MSME_0482,Services,Urban,Small,Male,26.43,21,Medium,Yes,Yes,Multiple,5,No,10.03,Culture
+MSME_0483,Manufacturing,Semi-Urban,Medium,Male,14.91,199,Medium,Yes,Yes,WhatsApp,9,No,16.32,Infrastructure
+MSME_0484,Services,Urban,Micro,Female,18.0,5,Low,No,Yes,Social Media,8,No,9.46,Culture
+MSME_0485,Manufacturing,Urban,Micro,Male,11.09,4,Low,Yes,Yes,Social Media,7,Yes,23.18,Culture
+MSME_0486,Education,Urban,Medium,Male,19.67,152,High,No,Yes,Social Media,8,Yes,5.98,Infrastructure
+MSME_0487,Retail,Urban,Micro,Male,12.35,8,Low,Yes,No,WhatsApp,6,No,-6.22,Infrastructure
+MSME_0488,Retail,Semi-Urban,Small,Male,10.29,29,Medium,Yes,Yes,WhatsApp,3,No,-5.93,Finance
+MSME_0489,Healthcare,Urban,Micro,Male,23.46,1,High,No,No,None,7,No,17.34,Culture
+MSME_0490,Textile,Urban,Micro,Male,22.82,1,Low,No,Yes,None,8,Yes,15.07,Skills
+MSME_0491,Manufacturing,Urban,Micro,Male,32.13,1,Low,No,Yes,Social Media,8,No,-11.45,Infrastructure
+MSME_0492,Services,Urban,Micro,Male,15.51,1,Medium,No,Yes,Social Media,1,Yes,2.9,Finance
+MSME_0493,Retail,Urban,Small,Female,25.66,39,High,No,Yes,Social Media,7,Yes,3.27,Cybersecurity
+MSME_0494,Retail,Urban,Micro,Female,27.95,9,High,Yes,No,E-commerce,3,No,-2.52,Cybersecurity
+MSME_0495,Manufacturing,Semi-Urban,Micro,Female,26.23,3,Medium,Yes,No,Social Media,2,No,-9.1,Skills
+MSME_0496,Manufacturing,Semi-Urban,Micro,Male,12.24,7,Low,Yes,Yes,Social Media,2,Yes,-2.74,Infrastructure
+MSME_0497,Manufacturing,Semi-Urban,Micro,Female,21.97,8,Medium,No,Yes,Multiple,8,No,-4.53,Infrastructure
+MSME_0498,Retail,Urban,Small,Female,24.99,31,Medium,No,Yes,Multiple,9,Yes,-8.86,Finance
+MSME_0499,Healthcare,Urban,Medium,Male,20.17,241,Medium,Yes,No,Social Media,3,Yes,13.29,Finance
+MSME_0500,Healthcare,Rural,Micro,Female,5.74,1,Low,No,No,WhatsApp,3,Yes,7.83,Infrastructure
+MSME_0501,Services,Semi-Urban,Small,Male,22.12,33,Low,No,Yes,WhatsApp,6,No,0.36,Finance
+MSME_0502,Manufacturing,Urban,Small,Female,75.76,19,Medium,Yes,No,None,10,Yes,-15.71,Skills
+MSME_0503,Retail,Urban,Micro,Other,16.18,3,Medium,Yes,No,E-commerce,1,No,2.01,Skills
+MSME_0504,Food,Urban,Medium,Male,12.98,73,Low,No,Yes,Social Media,6,Yes,10.21,Skills
+MSME_0505,Services,Urban,Micro,Female,25.13,4,Low,No,Yes,None,3,Yes,-2.36,Finance
+MSME_0506,Retail,Urban,Micro,Male,24.23,8,High,No,No,WhatsApp,4,Yes,-6.5,Skills
+MSME_0507,Education,Semi-Urban,Small,Female,41.08,25,Medium,Yes,No,Social Media,9,No,3.77,Skills
+MSME_0508,Food,Semi-Urban,Micro,Male,9.44,1,Low,No,Yes,WhatsApp,3,No,8.35,Skills
+MSME_0509,Education,Semi-Urban,Small,Female,31.15,24,Low,Yes,Yes,WhatsApp,1,No,-15.0,Infrastructure
+MSME_0510,Services,Semi-Urban,Small,Male,28.62,25,Low,Yes,Yes,WhatsApp,3,No,18.54,Cybersecurity
+MSME_0511,Services,Rural,Micro,Male,18.44,9,High,No,Yes,Social Media,7,No,-7.49,Finance
+MSME_0512,Manufacturing,Semi-Urban,Small,Male,24.61,43,Medium,Yes,No,WhatsApp,7,No,0.77,Culture
+MSME_0513,Education,Rural,Micro,Female,37.25,1,Medium,No,Yes,Social Media,5,Yes,16.81,Finance
+MSME_0514,Textile,Urban,Micro,Female,33.9,3,Medium,Yes,No,None,1,No,6.25,Infrastructure
+MSME_0515,Retail,Urban,Small,Female,10.12,13,Low,No,No,Social Media,8,No,15.96,Skills
+MSME_0516,Retail,Urban,Medium,Female,32.85,92,High,No,Yes,Social Media,10,No,20.54,Infrastructure
+MSME_0517,Manufacturing,Semi-Urban,Micro,Male,19.32,5,Medium,Yes,Yes,None,8,No,-9.6,Infrastructure
+MSME_0518,Food,Rural,Micro,Male,20.98,3,Low,No,Yes,None,10,No,14.02,Skills
+MSME_0519,Healthcare,Urban,Small,Male,20.99,22,Low,Yes,No,Multiple,10,No,18.25,Skills
+MSME_0520,Retail,Rural,Small,Male,18.35,19,Medium,No,Yes,WhatsApp,10,No,1.24,Culture
+MSME_0521,Manufacturing,Urban,Small,Male,41.06,20,High,Yes,Yes,Social Media,2,No,2.04,Finance
+MSME_0522,Manufacturing,Rural,Micro,Male,19.1,2,Low,Yes,No,None,10,No,-14.13,Finance
+MSME_0523,Healthcare,Urban,Micro,Male,10.26,2,High,Yes,Yes,None,3,No,12.81,Finance
+MSME_0524,Food,Urban,Micro,Male,15.86,7,Medium,Yes,No,Social Media,4,No,-20.35,Finance
+MSME_0525,Food,Urban,Small,Male,22.36,32,Low,No,No,Multiple,1,No,14.69,Skills
+MSME_0526,Manufacturing,Urban,Micro,Male,41.99,7,Low,Yes,Yes,Social Media,4,Yes,-9.18,Skills
+MSME_0527,Manufacturing,Urban,Micro,Female,28.84,7,Low,Yes,Yes,Multiple,5,No,18.91,Finance
+MSME_0528,Retail,Urban,Medium,Female,12.06,52,Medium,Yes,No,Multiple,3,Yes,8.96,Finance
+MSME_0529,Retail,Rural,Micro,Female,89.22,7,Low,Yes,No,None,10,No,15.09,Infrastructure
+MSME_0530,Textile,Semi-Urban,Medium,Male,23.54,98,Low,No,Yes,Multiple,2,No,-3.13,Culture
+MSME_0531,Food,Urban,Small,Male,43.17,35,Medium,No,Yes,None,6,No,-8.33,Cybersecurity
+MSME_0532,Healthcare,Semi-Urban,Small,Female,18.34,42,Medium,Yes,Yes,Social Media,8,No,-12.64,Cybersecurity
+MSME_0533,Healthcare,Semi-Urban,Micro,Male,27.66,5,Low,No,No,WhatsApp,7,No,15.91,Cybersecurity
+MSME_0534,Manufacturing,Urban,Micro,Male,33.24,2,Medium,No,Yes,Social Media,1,Yes,11.63,Culture
+MSME_0535,Food,Urban,Small,Male,41.72,16,Medium,Yes,Yes,WhatsApp,4,No,11.98,Infrastructure
+MSME_0536,Education,Urban,Small,Male,37.88,41,Medium,No,No,None,3,No,7.91,Finance
+MSME_0537,Food,Urban,Small,Male,33.9,13,High,No,Yes,WhatsApp,6,No,10.44,Infrastructure
+MSME_0538,Retail,Semi-Urban,Micro,Male,16.63,4,Low,No,Yes,WhatsApp,9,No,2.08,Finance
+MSME_0539,Manufacturing,Urban,Small,Female,14.25,45,High,No,Yes,E-commerce,9,No,8.7,Culture
+MSME_0540,Retail,Semi-Urban,Small,Male,24.52,41,Medium,Yes,No,Multiple,7,Yes,-3.57,Skills
+MSME_0541,Healthcare,Semi-Urban,Small,Male,35.16,37,Medium,No,Yes,Social Media,9,No,1.57,Infrastructure
+MSME_0542,Services,Urban,Small,Female,17.57,22,Medium,No,No,WhatsApp,8,Yes,35.43,Finance
+MSME_0543,Retail,Semi-Urban,Small,Male,38.06,10,Medium,No,No,Social Media,5,No,5.39,Skills
+MSME_0544,Services,Urban,Small,Male,48.02,44,Low,No,Yes,None,9,No,-14.72,Skills
+MSME_0545,Services,Rural,Micro,Female,11.59,6,Medium,Yes,Yes,Social Media,7,Yes,0.91,Finance
+MSME_0546,Manufacturing,Urban,Micro,Male,12.16,4,Medium,No,Yes,None,5,No,-5.58,Skills
+MSME_0547,Retail,Rural,Micro,Male,18.46,9,Medium,No,Yes,Social Media,8,No,6.59,Finance
+MSME_0548,Services,Semi-Urban,Micro,Male,24.16,7,Low,Yes,No,Social Media,7,No,-3.89,Skills
+MSME_0549,Manufacturing,Urban,Micro,Male,14.66,9,High,Yes,No,Multiple,9,Yes,2.88,Skills
+MSME_0550,Food,Semi-Urban,Micro,Male,45.21,3,Medium,No,Yes,Social Media,10,Yes,-2.4,Culture
+MSME_0551,Manufacturing,Rural,Micro,Female,25.91,1,Low,Yes,Yes,WhatsApp,1,No,6.97,Skills
+MSME_0552,Textile,Semi-Urban,Micro,Male,20.57,5,Medium,Yes,Yes,Social Media,9,Yes,-1.27,Skills
+MSME_0553,Manufacturing,Rural,Small,Male,8.49,31,Medium,No,No,WhatsApp,7,No,8.57,Cybersecurity
+MSME_0554,Manufacturing,Rural,Medium,Male,9.12,156,Medium,Yes,Yes,E-commerce,1,No,24.49,Infrastructure
+MSME_0555,Textile,Urban,Micro,Male,23.77,4,Medium,Yes,Yes,WhatsApp,1,Yes,-6.54,Skills
+MSME_0556,Manufacturing,Urban,Medium,Male,5.59,150,High,Yes,Yes,Social Media,5,No,12.24,Skills
+MSME_0557,Retail,Semi-Urban,Micro,Male,36.88,5,Low,Yes,Yes,WhatsApp,8,No,-19.53,Culture
+MSME_0558,Retail,Urban,Micro,Male,18.27,4,Medium,No,Yes,None,9,No,2.67,Skills
+MSME_0559,Food,Rural,Micro,Male,140.59,4,High,No,Yes,None,6,No,7.29,Skills
+MSME_0560,Services,Rural,Micro,Male,80.22,4,High,Yes,Yes,E-commerce,10,No,-2.48,Culture
+MSME_0561,Services,Urban,Small,Male,18.01,45,Medium,Yes,No,E-commerce,8,No,-12.87,Finance
+MSME_0562,Retail,Urban,Small,Female,18.84,27,High,No,Yes,Social Media,6,No,4.62,Culture
+MSME_0563,Retail,Semi-Urban,Micro,Male,36.5,2,Low,Yes,Yes,Social Media,6,Yes,20.32,Skills
+MSME_0564,Retail,Urban,Micro,Male,55.81,9,High,Yes,Yes,Social Media,4,No,3.54,Infrastructure
+MSME_0565,Manufacturing,Rural,Micro,Male,7.52,2,Low,Yes,Yes,Social Media,5,No,10.59,Culture
+MSME_0566,Manufacturing,Urban,Micro,Female,6.88,6,Low,No,Yes,Social Media,2,No,16.27,Finance
+MSME_0567,Manufacturing,Semi-Urban,Micro,Male,13.83,2,Low,No,Yes,E-commerce,3,No,29.71,Culture
+MSME_0568,Manufacturing,Urban,Micro,Female,28.49,5,Medium,No,Yes,E-commerce,3,No,-5.52,Cybersecurity
+MSME_0569,Education,Semi-Urban,Small,Female,27.06,45,Low,No,Yes,Multiple,5,No,-4.49,Skills
+MSME_0570,Retail,Urban,Medium,Female,38.16,177,Low,No,Yes,Social Media,5,Yes,2.08,Cybersecurity
+MSME_0571,Manufacturing,Semi-Urban,Micro,Male,9.78,7,Low,No,Yes,E-commerce,6,Yes,11.15,Finance
+MSME_0572,Food,Urban,Medium,Male,5.0,96,Low,No,No,Multiple,5,Yes,-18.21,Culture
+MSME_0573,Manufacturing,Semi-Urban,Micro,Female,33.61,7,Medium,Yes,Yes,E-commerce,6,No,11.54,Skills
+MSME_0574,Services,Rural,Micro,Other,12.22,6,Medium,No,Yes,Social Media,8,No,6.48,Skills
+MSME_0575,Textile,Urban,Micro,Female,5.98,5,Low,No,Yes,Social Media,2,No,-0.34,Finance
+MSME_0576,Education,Urban,Small,Male,21.91,26,Medium,No,Yes,Social Media,4,No,9.26,Skills
+MSME_0577,Retail,Urban,Medium,Male,32.33,129,High,Yes,Yes,WhatsApp,6,No,13.9,Finance
+MSME_0578,Education,Semi-Urban,Small,Male,18.67,40,Medium,Yes,Yes,None,5,No,15.28,Cybersecurity
+MSME_0579,Manufacturing,Semi-Urban,Micro,Female,15.26,3,Low,No,No,Social Media,1,No,5.15,Culture
+MSME_0580,Retail,Semi-Urban,Small,Male,18.25,18,Medium,No,Yes,Social Media,9,No,8.26,Finance
+MSME_0581,Manufacturing,Urban,Micro,Male,16.08,1,Low,No,Yes,None,3,Yes,7.88,Finance
+MSME_0582,Healthcare,Urban,Small,Female,8.95,46,Low,Yes,No,None,2,Yes,17.31,Culture
+MSME_0583,Manufacturing,Semi-Urban,Micro,Male,13.08,2,Low,No,No,WhatsApp,9,No,8.81,Skills
+MSME_0584,Retail,Urban,Micro,Female,27.46,4,High,No,Yes,None,7,No,11.45,Finance
+MSME_0585,Services,Rural,Micro,Male,24.36,1,Low,No,Yes,WhatsApp,5,No,13.93,Skills
+MSME_0586,Retail,Urban,Small,Male,22.22,44,Low,No,Yes,Social Media,6,No,24.59,Skills
+MSME_0587,Retail,Semi-Urban,Micro,Male,11.06,7,Low,No,Yes,WhatsApp,4,Yes,-0.86,Finance
+MSME_0588,Retail,Urban,Small,Female,18.01,29,High,No,Yes,E-commerce,1,No,21.26,Infrastructure
+MSME_0589,Retail,Urban,Micro,Male,5.44,2,Medium,No,Yes,Multiple,4,No,29.71,Infrastructure
+MSME_0590,Retail,Semi-Urban,Small,Male,22.36,28,Low,No,No,Social Media,9,Yes,-0.22,Finance
+MSME_0591,Retail,Semi-Urban,Small,Female,47.34,46,Medium,Yes,Yes,E-commerce,1,No,2.83,Cybersecurity
+MSME_0592,Services,Rural,Small,Male,8.29,27,Medium,Yes,Yes,WhatsApp,10,No,0.72,Infrastructure
+MSME_0593,Retail,Urban,Micro,Male,14.13,4,Medium,No,Yes,E-commerce,3,No,11.57,Finance
+MSME_0594,Retail,Urban,Micro,Male,24.47,7,Low,No,No,Social Media,5,Yes,-13.62,Finance
+MSME_0595,Textile,Semi-Urban,Micro,Male,42.59,7,High,No,Yes,WhatsApp,7,No,0.01,Finance
+MSME_0596,Manufacturing,Semi-Urban,Small,Male,15.35,21,Low,No,Yes,Multiple,9,No,2.26,Skills
+MSME_0597,Services,Urban,Micro,Male,13.26,3,Medium,Yes,Yes,E-commerce,6,Yes,1.39,Finance
+MSME_0598,Retail,Urban,Micro,Male,6.16,5,Low,No,Yes,WhatsApp,3,No,1.29,Skills
+MSME_0599,Retail,Urban,Micro,Male,21.37,1,Low,No,Yes,Social Media,7,No,0.11,Finance
+MSME_0600,Retail,Rural,Micro,Female,68.39,1,Low,Yes,Yes,Social Media,4,No,12.77,Infrastructure
+MSME_0601,Retail,Urban,Small,Male,23.72,14,Medium,Yes,Yes,WhatsApp,3,No,10.38,Culture
+MSME_0602,Retail,Urban,Micro,Male,19.82,9,Low,No,Yes,Multiple,7,Yes,22.03,Skills
+MSME_0603,Retail,Urban,Small,Male,24.37,42,Medium,Yes,Yes,Multiple,7,No,12.8,Infrastructure
+MSME_0604,Retail,Urban,Micro,Male,19.95,4,Low,No,No,WhatsApp,4,No,-5.98,Cybersecurity
+MSME_0605,Retail,Urban,Micro,Male,12.33,4,Medium,Yes,Yes,WhatsApp,7,Yes,3.3,Infrastructure
+MSME_0606,Manufacturing,Semi-Urban,Micro,Male,32.92,2,High,No,Yes,Multiple,2,No,2.24,Skills
+MSME_0607,Retail,Urban,Micro,Female,23.0,9,Medium,No,Yes,WhatsApp,1,No,7.55,Skills
+MSME_0608,Manufacturing,Rural,Micro,Male,20.3,9,Medium,No,Yes,E-commerce,2,No,15.93,Culture
+MSME_0609,Manufacturing,Urban,Small,Female,11.19,38,Medium,Yes,No,Social Media,4,No,6.86,Finance
+MSME_0610,Services,Semi-Urban,Micro,Female,43.91,2,Low,No,Yes,None,8,Yes,6.88,Skills
+MSME_0611,Retail,Rural,Small,Male,29.93,23,High,Yes,Yes,E-commerce,3,No,5.1,Infrastructure
+MSME_0612,Food,Semi-Urban,Micro,Male,14.41,9,Low,Yes,Yes,Multiple,10,Yes,13.11,Infrastructure
+MSME_0613,Services,Semi-Urban,Micro,Male,36.64,6,Medium,No,No,None,6,Yes,-0.69,Culture
+MSME_0614,Retail,Urban,Small,Female,14.9,38,Medium,No,No,Social Media,6,No,-9.57,Skills
+MSME_0615,Textile,Urban,Micro,Male,12.56,4,Low,No,Yes,None,9,No,11.45,Finance
+MSME_0616,Education,Semi-Urban,Micro,Male,12.73,2,Low,Yes,Yes,Multiple,9,No,8.75,Cybersecurity
+MSME_0617,Retail,Rural,Micro,Male,6.94,2,Medium,Yes,Yes,WhatsApp,4,Yes,18.23,Finance
+MSME_0618,Retail,Semi-Urban,Micro,Female,26.65,9,High,Yes,Yes,Social Media,9,No,-19.28,Finance
+MSME_0619,Food,Semi-Urban,Small,Female,6.69,48,High,No,No,Social Media,6,No,4.0,Skills
+MSME_0620,Services,Semi-Urban,Micro,Male,9.61,3,Medium,No,Yes,WhatsApp,2,No,6.07,Culture
+MSME_0621,Retail,Urban,Small,Female,5.78,47,Medium,No,Yes,WhatsApp,10,No,-10.11,Culture
+MSME_0622,Retail,Urban,Small,Male,19.07,27,High,No,No,E-commerce,6,No,4.13,Cybersecurity
+MSME_0623,Manufacturing,Semi-Urban,Micro,Male,18.35,4,Low,Yes,No,Social Media,2,No,16.87,Finance
+MSME_0624,Manufacturing,Rural,Medium,Female,16.51,107,Low,Yes,Yes,Multiple,8,Yes,25.86,Skills
+MSME_0625,Services,Urban,Micro,Male,10.75,9,Medium,Yes,No,Social Media,4,No,14.82,Finance
+MSME_0626,Manufacturing,Semi-Urban,Medium,Male,9.94,106,High,Yes,Yes,Social Media,5,No,1.76,Culture
+MSME_0627,Manufacturing,Urban,Micro,Male,26.54,6,High,Yes,No,WhatsApp,8,No,17.62,Skills
+MSME_0628,Services,Semi-Urban,Small,Female,14.44,22,Medium,No,No,WhatsApp,8,Yes,14.11,Finance
+MSME_0629,Retail,Urban,Micro,Female,24.28,4,Low,Yes,Yes,Social Media,6,No,0.16,Infrastructure
+MSME_0630,Retail,Urban,Micro,Male,11.81,7,Medium,No,No,Social Media,4,No,-0.82,Skills
+MSME_0631,Services,Semi-Urban,Small,Female,22.39,23,Low,Yes,No,Social Media,1,No,3.31,Skills
+MSME_0632,Textile,Urban,Small,Male,43.9,42,Low,No,Yes,None,7,No,-5.51,Culture
+MSME_0633,Manufacturing,Semi-Urban,Micro,Male,28.55,4,Medium,No,Yes,None,8,No,1.89,Finance
+MSME_0634,Manufacturing,Semi-Urban,Micro,Male,15.68,5,Low,No,No,WhatsApp,9,No,9.87,Finance
+MSME_0635,Retail,Rural,Small,Male,23.44,17,High,Yes,Yes,None,2,No,15.39,Finance
+MSME_0636,Manufacturing,Urban,Small,Male,17.38,43,Medium,No,Yes,None,1,Yes,1.21,Skills
+MSME_0637,Manufacturing,Urban,Medium,Female,20.18,182,Medium,No,No,Social Media,4,No,18.88,Finance
+MSME_0638,Retail,Urban,Small,Male,16.52,14,Low,Yes,No,Multiple,5,No,11.5,Infrastructure
+MSME_0639,Retail,Rural,Medium,Male,18.2,208,Low,Yes,Yes,Multiple,10,No,11.96,Finance
+MSME_0640,Manufacturing,Rural,Small,Male,22.81,18,Low,Yes,Yes,Social Media,1,No,-4.19,Cybersecurity
+MSME_0641,Retail,Semi-Urban,Micro,Male,11.07,1,High,No,Yes,Social Media,5,Yes,23.08,Finance
+MSME_0642,Retail,Rural,Micro,Female,10.92,3,High,No,Yes,Social Media,6,No,10.53,Finance
+MSME_0643,Retail,Semi-Urban,Small,Male,8.73,39,Medium,No,Yes,Social Media,3,No,1.67,Finance
+MSME_0644,Retail,Semi-Urban,Small,Male,7.69,21,Low,Yes,No,None,7,No,-0.09,Culture
+MSME_0645,Retail,Urban,Micro,Female,9.68,3,High,Yes,Yes,WhatsApp,6,Yes,1.9,Skills
+MSME_0646,Textile,Semi-Urban,Micro,Male,22.1,9,Low,No,Yes,None,4,No,-5.18,Culture
+MSME_0647,Manufacturing,Urban,Medium,Male,11.76,79,Low,Yes,Yes,None,3,No,14.88,Culture
+MSME_0648,Services,Rural,Micro,Male,27.34,9,Medium,No,No,E-commerce,5,No,-4.16,Cybersecurity
+MSME_0649,Food,Semi-Urban,Micro,Male,20.51,2,High,No,Yes,None,3,No,7.9,Culture
+MSME_0650,Manufacturing,Semi-Urban,Micro,Other,6.17,3,Low,Yes,Yes,Social Media,10,No,0.5,Finance
+MSME_0651,Retail,Urban,Micro,Female,29.75,4,Low,No,Yes,WhatsApp,9,No,11.71,Culture
+MSME_0652,Manufacturing,Urban,Micro,Male,32.67,9,High,Yes,Yes,E-commerce,9,No,13.07,Cybersecurity
+MSME_0653,Manufacturing,Urban,Micro,Female,11.06,3,Low,No,Yes,Social Media,6,No,-1.44,Cybersecurity
+MSME_0654,Services,Urban,Micro,Male,25.84,7,Low,Yes,Yes,Social Media,6,No,4.66,Finance
+MSME_0655,Manufacturing,Urban,Small,Male,12.01,44,Medium,No,Yes,Multiple,4,No,-9.43,Infrastructure
+MSME_0656,Retail,Rural,Micro,Male,21.3,7,High,Yes,Yes,None,4,No,22.01,Finance
+MSME_0657,Retail,Semi-Urban,Small,Male,9.41,32,Medium,No,Yes,Social Media,2,Yes,15.68,Finance
+MSME_0658,Manufacturing,Urban,Small,Male,6.85,18,High,No,Yes,None,10,No,-8.96,Infrastructure
+MSME_0659,Services,Urban,Micro,Male,15.96,2,Medium,Yes,Yes,None,4,No,-3.67,Cybersecurity
+MSME_0660,Manufacturing,Urban,Small,Female,18.65,40,Low,No,Yes,WhatsApp,8,Yes,3.65,Infrastructure
+MSME_0661,Manufacturing,Semi-Urban,Micro,Male,15.82,2,High,Yes,Yes,Social Media,10,Yes,5.39,Culture
+MSME_0662,Healthcare,Semi-Urban,Small,Male,9.87,41,Medium,No,Yes,Multiple,2,Yes,-1.86,Finance
+MSME_0663,Services,Rural,Micro,Male,15.8,2,Low,Yes,Yes,WhatsApp,9,No,-6.45,Finance
+MSME_0664,Retail,Urban,Small,Male,23.61,22,Medium,No,Yes,Social Media,1,No,8.95,Infrastructure
+MSME_0665,Retail,Rural,Small,Male,19.55,14,Low,Yes,Yes,WhatsApp,2,Yes,22.39,Skills
+MSME_0666,Retail,Rural,Micro,Male,22.41,8,Low,Yes,Yes,None,2,No,5.55,Culture
+MSME_0667,Retail,Urban,Micro,Female,13.44,9,Low,Yes,No,Social Media,6,No,2.08,Skills
+MSME_0668,Retail,Rural,Small,Male,40.57,43,Medium,No,No,Social Media,7,No,1.03,Skills
+MSME_0669,Retail,Urban,Small,Male,9.92,46,High,Yes,Yes,Social Media,3,No,-5.97,Skills
+MSME_0670,Retail,Rural,Micro,Male,26.91,7,Medium,No,Yes,Multiple,9,No,-1.72,Finance
+MSME_0671,Retail,Urban,Small,Male,40.82,15,High,No,Yes,Social Media,5,No,16.36,Cybersecurity
+MSME_0672,Textile,Rural,Micro,Male,26.8,6,Low,Yes,Yes,E-commerce,5,Yes,-15.71,Skills
+MSME_0673,Retail,Rural,Small,Female,17.79,12,Low,No,Yes,Multiple,4,Yes,5.7,Skills
+MSME_0674,Manufacturing,Rural,Micro,Male,14.63,3,Low,Yes,No,Social Media,9,No,5.28,Culture
+MSME_0675,Manufacturing,Semi-Urban,Small,Male,37.4,35,Low,Yes,Yes,Multiple,8,No,6.18,Skills
+MSME_0676,Healthcare,Urban,Micro,Male,8.55,9,Low,No,No,Multiple,4,No,12.27,Culture
+MSME_0677,Retail,Urban,Micro,Male,11.22,8,Medium,No,Yes,Multiple,4,Yes,5.61,Finance
+MSME_0678,Manufacturing,Urban,Micro,Male,15.82,5,High,No,No,Social Media,2,Yes,0.46,Finance
+MSME_0679,Healthcare,Urban,Micro,Female,42.21,6,High,Yes,No,E-commerce,9,No,-1.57,Cybersecurity
+MSME_0680,Textile,Semi-Urban,Micro,Male,25.23,1,Low,Yes,Yes,None,3,No,17.98,Culture
+MSME_0681,Food,Urban,Micro,Female,11.24,1,High,Yes,Yes,Multiple,4,No,15.41,Skills
+MSME_0682,Retail,Rural,Small,Male,16.67,45,Low,No,Yes,Social Media,7,No,33.78,Infrastructure
+MSME_0683,Retail,Semi-Urban,Micro,Female,13.89,2,Low,No,Yes,None,10,No,2.19,Cybersecurity
+MSME_0684,Services,Rural,Micro,Male,13.12,7,High,No,Yes,WhatsApp,8,No,-1.38,Finance
+MSME_0685,Education,Urban,Micro,Female,36.14,2,Medium,Yes,Yes,Social Media,8,No,9.53,Finance
+MSME_0686,Manufacturing,Rural,Micro,Male,8.82,2,Low,Yes,Yes,WhatsApp,4,Yes,9.29,Skills
+MSME_0687,Manufacturing,Rural,Micro,Female,52.73,5,Medium,Yes,No,None,7,No,11.36,Finance
+MSME_0688,Retail,Urban,Micro,Male,33.01,4,Low,Yes,Yes,WhatsApp,10,No,13.47,Finance
+MSME_0689,Food,Semi-Urban,Micro,Male,38.65,8,Medium,Yes,No,E-commerce,1,No,11.27,Culture
+MSME_0690,Retail,Semi-Urban,Micro,Male,15.21,4,Medium,No,Yes,Multiple,6,No,15.75,Finance
+MSME_0691,Retail,Urban,Micro,Female,18.36,6,High,No,No,WhatsApp,6,No,17.08,Culture
+MSME_0692,Manufacturing,Semi-Urban,Micro,Male,8.5,5,Low,No,Yes,E-commerce,6,Yes,17.26,Skills
+MSME_0693,Manufacturing,Urban,Micro,Female,14.66,2,Low,No,Yes,WhatsApp,2,Yes,-17.61,Infrastructure
+MSME_0694,Retail,Urban,Micro,Male,27.01,8,Medium,Yes,No,WhatsApp,8,Yes,7.32,Infrastructure
+MSME_0695,Retail,Urban,Medium,Male,43.71,147,Medium,No,Yes,None,5,Yes,-4.23,Skills
+MSME_0696,Services,Urban,Micro,Male,10.34,9,Low,Yes,No,Multiple,5,No,15.55,Finance
+MSME_0697,Retail,Urban,Small,Female,16.13,18,Medium,No,Yes,E-commerce,2,No,-17.82,Finance
+MSME_0698,Manufacturing,Urban,Micro,Female,18.34,3,High,No,Yes,None,4,Yes,19.69,Culture
+MSME_0699,Retail,Rural,Small,Female,8.69,29,High,Yes,Yes,Social Media,9,No,-3.65,Finance
+MSME_0700,Manufacturing,Semi-Urban,Small,Male,28.64,49,High,No,No,Social Media,9,No,-5.94,Finance
+MSME_0701,Manufacturing,Rural,Micro,Male,13.01,9,High,Yes,Yes,E-commerce,6,No,8.56,Cybersecurity
+MSME_0702,Retail,Urban,Medium,Female,17.86,68,Medium,No,No,Social Media,9,No,1.27,Cybersecurity
+MSME_0703,Retail,Urban,Micro,Male,15.31,5,High,No,No,Social Media,4,No,22.79,Skills
+MSME_0704,Retail,Semi-Urban,Micro,Female,12.51,8,Low,Yes,Yes,E-commerce,1,Yes,18.63,Finance
+MSME_0705,Retail,Urban,Small,Female,20.0,28,Low,Yes,Yes,Social Media,2,No,-0.11,Infrastructure
+MSME_0706,Healthcare,Urban,Small,Female,17.65,32,Low,No,No,Social Media,1,Yes,15.42,Culture
+MSME_0707,Retail,Semi-Urban,Micro,Female,16.07,8,Medium,No,Yes,E-commerce,8,No,-0.45,Finance
+MSME_0708,Food,Urban,Micro,Male,12.97,3,Low,Yes,Yes,E-commerce,9,No,-0.54,Finance
+MSME_0709,Retail,Semi-Urban,Micro,Male,24.33,2,High,No,Yes,Multiple,10,No,12.14,Culture
+MSME_0710,Services,Semi-Urban,Micro,Female,54.17,7,Low,Yes,Yes,E-commerce,6,No,19.56,Cybersecurity
+MSME_0711,Food,Urban,Small,Male,21.84,42,Low,Yes,Yes,WhatsApp,2,No,0.59,Culture
+MSME_0712,Manufacturing,Urban,Micro,Female,36.51,3,Medium,Yes,Yes,Multiple,6,Yes,1.35,Finance
+MSME_0713,Manufacturing,Semi-Urban,Micro,Female,8.72,5,Low,Yes,No,None,9,No,8.01,Skills
+MSME_0714,Manufacturing,Urban,Micro,Male,22.08,3,Low,Yes,Yes,Social Media,3,No,-3.94,Infrastructure
+MSME_0715,Retail,Urban,Micro,Other,10.4,1,Low,No,Yes,Social Media,9,No,20.65,Finance
+MSME_0716,Education,Rural,Micro,Male,8.28,7,Medium,Yes,No,None,2,Yes,-4.04,Finance
+MSME_0717,Food,Urban,Small,Male,12.89,16,Medium,Yes,No,E-commerce,5,No,-1.33,Finance
+MSME_0718,Healthcare,Semi-Urban,Medium,Male,41.06,75,Medium,Yes,No,None,2,No,22.67,Skills
+MSME_0719,Retail,Rural,Small,Male,35.52,41,Medium,No,Yes,None,7,No,7.15,Skills
+MSME_0720,Services,Urban,Micro,Male,23.24,8,Medium,No,No,E-commerce,10,No,24.44,Culture
+MSME_0721,Education,Urban,Small,Male,8.01,14,Low,Yes,Yes,Multiple,9,No,2.81,Culture
+MSME_0722,Retail,Urban,Small,Female,17.85,37,Low,Yes,Yes,E-commerce,7,No,30.2,Cybersecurity
+MSME_0723,Retail,Urban,Small,Female,24.07,14,Medium,Yes,Yes,Social Media,5,No,11.16,Culture
+MSME_0724,Services,Urban,Micro,Male,22.32,1,Low,Yes,Yes,Multiple,4,No,-2.52,Finance
+MSME_0725,Manufacturing,Semi-Urban,Micro,Male,6.64,5,Low,Yes,No,Social Media,4,No,-2.68,Skills
+MSME_0726,Food,Urban,Micro,Female,11.77,6,Medium,Yes,Yes,None,10,Yes,-9.57,Skills
+MSME_0727,Retail,Semi-Urban,Micro,Male,19.33,1,Medium,Yes,No,Multiple,8,Yes,-8.48,Finance
+MSME_0728,Food,Rural,Micro,Male,27.71,7,Low,No,No,None,10,No,-1.6,Cybersecurity
+MSME_0729,Retail,Rural,Micro,Male,5.38,1,Low,Yes,Yes,E-commerce,10,Yes,-4.92,Finance
+MSME_0730,Retail,Semi-Urban,Micro,Male,18.22,2,High,No,Yes,WhatsApp,10,No,-20.78,Skills
+MSME_0731,Retail,Urban,Small,Male,21.89,39,High,No,Yes,WhatsApp,10,Yes,13.42,Infrastructure
+MSME_0732,Food,Semi-Urban,Micro,Female,33.44,7,Medium,No,Yes,WhatsApp,10,No,12.75,Skills
+MSME_0733,Services,Semi-Urban,Micro,Male,30.44,1,Medium,Yes,Yes,E-commerce,1,Yes,8.08,Infrastructure
+MSME_0734,Manufacturing,Urban,Medium,Male,28.49,203,Medium,Yes,No,None,5,No,-6.35,Skills
+MSME_0735,Manufacturing,Urban,Medium,Male,12.43,225,High,Yes,Yes,None,2,No,21.47,Finance
+MSME_0736,Textile,Rural,Small,Male,6.39,10,High,No,Yes,Social Media,9,No,3.22,Finance
+MSME_0737,Manufacturing,Urban,Medium,Female,15.87,215,Low,No,No,WhatsApp,7,No,-3.33,Cybersecurity
+MSME_0738,Food,Urban,Micro,Female,36.63,2,High,No,Yes,None,10,Yes,7.33,Finance
+MSME_0739,Manufacturing,Urban,Medium,Female,46.34,162,Low,No,No,WhatsApp,8,Yes,6.75,Finance
+MSME_0740,Manufacturing,Urban,Micro,Male,30.76,6,Low,Yes,Yes,E-commerce,6,No,-20.03,Skills
+MSME_0741,Manufacturing,Rural,Micro,Female,25.99,2,Medium,No,Yes,None,9,No,4.69,Finance
+MSME_0742,Retail,Semi-Urban,Micro,Female,25.22,6,Medium,Yes,Yes,None,6,No,6.21,Skills
+MSME_0743,Services,Semi-Urban,Micro,Female,14.39,8,High,Yes,Yes,WhatsApp,7,No,1.21,Infrastructure
+MSME_0744,Manufacturing,Urban,Micro,Male,18.58,2,Low,Yes,Yes,Multiple,7,No,-8.21,Culture
+MSME_0745,Retail,Urban,Small,Male,54.68,36,Medium,Yes,No,Social Media,9,Yes,-7.92,Infrastructure
+MSME_0746,Textile,Urban,Small,Male,11.41,17,High,No,Yes,Multiple,8,No,10.14,Finance
+MSME_0747,Manufacturing,Urban,Micro,Female,52.92,1,High,Yes,No,Social Media,1,No,12.62,Skills
+MSME_0748,Manufacturing,Urban,Micro,Male,16.56,7,Low,No,Yes,Social Media,4,No,0.52,Finance
+MSME_0749,Education,Semi-Urban,Small,Male,44.49,38,Low,No,Yes,Multiple,7,No,8.82,Finance
+MSME_0750,Services,Urban,Small,Female,8.64,15,Medium,No,Yes,Social Media,8,Yes,0.42,Skills
+MSME_0751,Retail,Semi-Urban,Micro,Female,28.55,6,Low,Yes,No,None,7,No,-3.53,Finance
+MSME_0752,Education,Urban,Small,Female,12.91,15,High,No,Yes,Multiple,3,Yes,7.14,Infrastructure
+MSME_0753,Services,Urban,Micro,Male,8.59,7,High,No,Yes,Multiple,4,No,-6.49,Infrastructure
+MSME_0754,Retail,Urban,Micro,Female,22.9,3,Low,Yes,No,Multiple,7,No,23.94,Culture
+MSME_0755,Retail,Rural,Medium,Male,36.81,191,Low,Yes,Yes,Social Media,8,No,-9.38,Culture
+MSME_0756,Food,Rural,Micro,Male,12.1,6,Low,No,No,None,7,No,7.84,Finance
+MSME_0757,Services,Rural,Micro,Male,8.17,3,High,No,Yes,Social Media,6,Yes,6.5,Skills
+MSME_0758,Manufacturing,Urban,Small,Male,19.01,32,Low,No,No,WhatsApp,9,No,5.61,Finance
+MSME_0759,Textile,Urban,Small,Male,19.06,16,Medium,No,No,Multiple,9,No,19.83,Skills
+MSME_0760,Food,Semi-Urban,Micro,Female,27.91,8,Medium,No,No,WhatsApp,7,No,-21.86,Finance
+MSME_0761,Retail,Urban,Micro,Male,35.51,2,Medium,Yes,Yes,E-commerce,8,Yes,9.12,Finance
+MSME_0762,Retail,Rural,Micro,Female,19.38,9,Low,Yes,Yes,E-commerce,6,Yes,2.27,Skills
+MSME_0763,Retail,Urban,Small,Male,61.15,22,Low,Yes,No,E-commerce,1,Yes,10.84,Infrastructure
+MSME_0764,Services,Urban,Micro,Male,22.98,5,High,No,Yes,Multiple,1,No,5.55,Infrastructure
+MSME_0765,Retail,Urban,Micro,Male,16.32,9,High,No,Yes,Social Media,6,Yes,4.25,Skills
+MSME_0766,Manufacturing,Urban,Medium,Male,7.64,187,Medium,Yes,No,E-commerce,2,No,-7.07,Skills
+MSME_0767,Food,Semi-Urban,Micro,Male,17.16,5,Low,No,Yes,Multiple,8,No,-1.73,Skills
+MSME_0768,Textile,Urban,Micro,Male,16.41,7,Low,Yes,Yes,WhatsApp,1,No,36.32,Infrastructure
+MSME_0769,Retail,Urban,Micro,Male,35.74,9,Medium,Yes,Yes,Social Media,2,No,10.93,Finance
+MSME_0770,Food,Urban,Small,Male,26.51,24,Low,Yes,Yes,E-commerce,8,Yes,15.53,Infrastructure
+MSME_0771,Retail,Urban,Micro,Male,9.9,4,High,Yes,Yes,WhatsApp,6,No,1.48,Infrastructure
+MSME_0772,Food,Semi-Urban,Micro,Female,22.27,2,Medium,Yes,Yes,Social Media,10,No,-3.56,Finance
+MSME_0773,Retail,Rural,Small,Male,30.05,34,Low,Yes,Yes,Multiple,2,No,12.76,Finance
+MSME_0774,Manufacturing,Rural,Micro,Female,50.24,2,High,Yes,No,E-commerce,2,No,-14.04,Finance
+MSME_0775,Food,Semi-Urban,Micro,Female,34.21,3,High,Yes,No,Multiple,7,Yes,-1.51,Skills
+MSME_0776,Retail,Urban,Micro,Female,31.71,2,Low,No,Yes,Multiple,5,No,1.45,Culture
+MSME_0777,Retail,Semi-Urban,Micro,Female,20.82,3,Medium,Yes,Yes,None,5,No,14.45,Skills
+MSME_0778,Services,Urban,Micro,Male,25.36,6,Low,No,No,Social Media,8,No,9.14,Skills
+MSME_0779,Services,Urban,Micro,Female,42.51,3,Low,Yes,Yes,WhatsApp,7,Yes,0.27,Cybersecurity
+MSME_0780,Services,Rural,Micro,Female,9.03,8,Low,Yes,Yes,Social Media,9,Yes,8.69,Finance
+MSME_0781,Services,Urban,Micro,Male,16.29,6,Medium,Yes,Yes,Multiple,4,No,1.97,Finance
+MSME_0782,Manufacturing,Rural,Small,Male,12.63,28,High,Yes,Yes,Social Media,10,No,15.7,Skills
+MSME_0783,Retail,Urban,Medium,Male,25.22,116,Medium,No,No,Social Media,4,No,7.36,Infrastructure
+MSME_0784,Retail,Semi-Urban,Small,Female,42.02,27,Low,Yes,Yes,E-commerce,2,No,22.36,Infrastructure
+MSME_0785,Retail,Semi-Urban,Small,Female,14.04,48,Medium,No,No,Social Media,3,No,2.22,Skills
+MSME_0786,Education,Rural,Micro,Male,4.79,9,Low,No,Yes,Social Media,1,Yes,17.25,Cybersecurity
+MSME_0787,Manufacturing,Semi-Urban,Medium,Male,15.68,165,High,No,No,E-commerce,1,Yes,5.9,Infrastructure
+MSME_0788,Manufacturing,Semi-Urban,Micro,Male,34.75,5,Medium,No,Yes,Social Media,7,No,-1.97,Finance
+MSME_0789,Manufacturing,Urban,Medium,Male,27.73,116,Low,No,Yes,Social Media,5,No,31.02,Infrastructure
+MSME_0790,Education,Semi-Urban,Medium,Other,25.97,188,Low,Yes,Yes,WhatsApp,3,No,18.1,Finance
+MSME_0791,Retail,Urban,Small,Male,16.98,39,Medium,No,Yes,None,7,No,7.34,Infrastructure
+MSME_0792,Manufacturing,Semi-Urban,Medium,Male,9.32,245,Low,Yes,Yes,E-commerce,2,No,12.66,Finance
+MSME_0793,Manufacturing,Semi-Urban,Micro,Male,27.36,5,Medium,Yes,Yes,WhatsApp,3,No,-5.82,Infrastructure
+MSME_0794,Services,Semi-Urban,Micro,Female,12.18,1,Low,No,Yes,E-commerce,1,Yes,-5.47,Skills
+MSME_0795,Retail,Urban,Micro,Male,74.47,2,Low,No,Yes,WhatsApp,8,Yes,16.14,Culture
+MSME_0796,Textile,Urban,Micro,Female,28.28,9,Medium,No,Yes,Multiple,2,No,5.05,Skills
+MSME_0797,Education,Semi-Urban,Micro,Male,14.18,2,High,Yes,No,Social Media,7,No,3.44,Infrastructure
+MSME_0798,Manufacturing,Urban,Small,Male,13.92,46,High,No,No,None,9,No,2.12,Finance
+MSME_0799,Services,Urban,Medium,Male,19.0,222,Low,Yes,No,Multiple,6,Yes,6.52,Cybersecurity
+MSME_0800,Education,Urban,Micro,Male,17.4,8,Low,Yes,No,Multiple,2,Yes,2.46,Culture
+MSME_0801,Services,Rural,Small,Male,39.26,44,Low,Yes,Yes,Social Media,2,No,-15.32,Finance
+MSME_0802,Retail,Semi-Urban,Medium,Female,22.46,199,Medium,Yes,Yes,Social Media,9,No,19.16,Cybersecurity
+MSME_0803,Manufacturing,Urban,Medium,Female,12.95,149,Medium,Yes,Yes,None,10,No,3.89,Skills
+MSME_0804,Services,Urban,Medium,Other,62.44,188,High,No,No,Social Media,8,No,23.32,Infrastructure
+MSME_0805,Manufacturing,Urban,Micro,Male,20.69,7,High,No,No,Multiple,9,No,-12.62,Infrastructure
+MSME_0806,Services,Semi-Urban,Medium,Female,31.86,107,Low,Yes,Yes,None,4,Yes,-12.66,Finance
+MSME_0807,Education,Semi-Urban,Small,Male,13.94,38,Medium,No,Yes,None,4,Yes,2.25,Cybersecurity
+MSME_0808,Education,Urban,Micro,Male,24.97,3,High,No,Yes,Social Media,2,No,14.78,Skills
+MSME_0809,Manufacturing,Urban,Micro,Male,24.21,6,High,No,Yes,None,10,No,-7.2,Finance
+MSME_0810,Retail,Urban,Small,Male,6.46,24,Low,No,Yes,None,1,Yes,-7.58,Culture
+MSME_0811,Healthcare,Semi-Urban,Micro,Female,67.3,9,Low,Yes,Yes,Multiple,10,No,8.72,Infrastructure
+MSME_0812,Food,Semi-Urban,Small,Male,43.57,25,Medium,No,No,Social Media,4,Yes,1.87,Finance
+MSME_0813,Retail,Urban,Small,Male,15.83,19,Low,No,Yes,Social Media,10,No,10.44,Finance
+MSME_0814,Education,Urban,Micro,Male,10.37,1,Low,Yes,No,WhatsApp,10,Yes,2.05,Infrastructure
+MSME_0815,Textile,Urban,Micro,Male,24.74,3,Low,Yes,No,Social Media,8,No,8.85,Finance
+MSME_0816,Manufacturing,Rural,Small,Male,21.16,11,Medium,No,No,E-commerce,2,Yes,18.66,Cybersecurity
+MSME_0817,Manufacturing,Urban,Micro,Male,24.86,8,Low,Yes,Yes,Multiple,8,No,-7.18,Infrastructure
+MSME_0818,Manufacturing,Semi-Urban,Micro,Female,22.53,7,Low,No,Yes,WhatsApp,1,Yes,16.85,Skills
+MSME_0819,Retail,Semi-Urban,Micro,Female,27.21,2,Low,Yes,Yes,Multiple,1,No,-12.04,Skills
+MSME_0820,Retail,Urban,Micro,Male,47.86,6,High,No,Yes,Social Media,4,No,11.09,Skills
+MSME_0821,Food,Urban,Medium,Male,28.24,80,High,Yes,Yes,Social Media,7,Yes,19.19,Skills
+MSME_0822,Retail,Urban,Micro,Male,10.7,3,Medium,No,No,Social Media,9,Yes,-0.24,Culture
+MSME_0823,Retail,Semi-Urban,Small,Female,45.49,49,Medium,No,No,WhatsApp,5,No,11.45,Cybersecurity
+MSME_0824,Manufacturing,Semi-Urban,Micro,Male,53.75,3,High,Yes,No,Multiple,2,No,0.13,Infrastructure
+MSME_0825,Manufacturing,Semi-Urban,Micro,Male,133.12,9,Low,No,No,Social Media,7,Yes,10.85,Skills
+MSME_0826,Education,Semi-Urban,Small,Male,10.24,10,Low,Yes,Yes,E-commerce,2,Yes,-17.58,Finance
+MSME_0827,Retail,Urban,Small,Male,23.24,12,Low,Yes,Yes,WhatsApp,9,Yes,6.62,Infrastructure
+MSME_0828,Retail,Rural,Micro,Male,5.76,6,Low,Yes,Yes,Multiple,9,Yes,8.95,Infrastructure
+MSME_0829,Services,Semi-Urban,Micro,Female,27.99,2,Low,No,Yes,Social Media,3,No,18.45,Infrastructure
+MSME_0830,Manufacturing,Urban,Micro,Male,14.46,9,High,Yes,No,Social Media,8,No,14.25,Finance
+MSME_0831,Retail,Rural,Micro,Male,63.69,6,Medium,Yes,Yes,Social Media,4,No,3.39,Culture
+MSME_0832,Manufacturing,Semi-Urban,Small,Female,12.62,32,Medium,Yes,Yes,WhatsApp,3,No,7.68,Skills
+MSME_0833,Retail,Semi-Urban,Micro,Female,7.29,5,High,No,Yes,Social Media,1,No,-9.46,Infrastructure
+MSME_0834,Retail,Semi-Urban,Micro,Male,15.14,9,Low,No,Yes,Multiple,5,No,21.44,Culture
+MSME_0835,Manufacturing,Rural,Micro,Male,6.14,1,Low,Yes,Yes,E-commerce,4,No,11.91,Infrastructure
+MSME_0836,Manufacturing,Semi-Urban,Medium,Male,31.52,198,Medium,Yes,No,E-commerce,1,No,-13.61,Skills
+MSME_0837,Education,Urban,Medium,Female,5.82,76,Medium,No,Yes,E-commerce,10,No,7.46,Infrastructure
+MSME_0838,Manufacturing,Urban,Micro,Male,20.43,6,Low,Yes,Yes,Social Media,8,Yes,8.22,Finance
+MSME_0839,Manufacturing,Rural,Small,Female,5.77,45,Medium,No,Yes,WhatsApp,8,Yes,-2.74,Culture
+MSME_0840,Services,Urban,Micro,Female,16.57,1,Medium,No,Yes,Multiple,8,Yes,5.97,Finance
+MSME_0841,Retail,Urban,Micro,Male,53.84,8,Medium,No,Yes,Multiple,3,Yes,-3.74,Skills
+MSME_0842,Services,Urban,Small,Male,24.94,12,Medium,Yes,No,Multiple,6,No,-9.05,Finance
+MSME_0843,Retail,Urban,Medium,Male,11.96,125,Low,No,Yes,Multiple,7,No,-1.13,Culture
+MSME_0844,Healthcare,Semi-Urban,Medium,Male,19.71,243,Low,No,Yes,Social Media,9,No,6.72,Infrastructure
+MSME_0845,Retail,Rural,Micro,Male,20.3,8,Medium,No,Yes,Social Media,5,Yes,14.28,Infrastructure
+MSME_0846,Manufacturing,Urban,Micro,Female,26.67,6,Low,Yes,No,Social Media,9,No,5.7,Infrastructure
+MSME_0847,Retail,Urban,Small,Female,8.85,32,High,Yes,Yes,WhatsApp,6,Yes,14.38,Culture
+MSME_0848,Healthcare,Urban,Micro,Male,28.66,5,Medium,Yes,Yes,Social Media,10,No,11.49,Finance
+MSME_0849,Manufacturing,Rural,Micro,Female,3.96,9,Low,No,Yes,WhatsApp,10,No,-5.35,Infrastructure
+MSME_0850,Manufacturing,Semi-Urban,Micro,Male,13.76,5,Medium,No,No,None,10,Yes,11.41,Infrastructure
+MSME_0851,Retail,Urban,Small,Male,14.98,20,Medium,Yes,Yes,Multiple,4,No,11.69,Finance
+MSME_0852,Services,Rural,Micro,Male,29.37,5,Low,No,Yes,None,1,No,22.42,Finance
+MSME_0853,Retail,Rural,Micro,Male,20.36,3,High,Yes,Yes,Multiple,1,Yes,9.11,Finance
+MSME_0854,Textile,Rural,Medium,Female,8.64,140,High,No,Yes,Social Media,10,Yes,-7.35,Finance
+MSME_0855,Retail,Rural,Micro,Female,11.12,1,Medium,No,No,Social Media,5,No,-0.54,Skills
+MSME_0856,Retail,Urban,Micro,Male,22.63,2,Low,Yes,No,None,3,Yes,-13.53,Finance
+MSME_0857,Retail,Semi-Urban,Micro,Male,19.15,8,Medium,Yes,Yes,Social Media,5,No,10.1,Infrastructure
+MSME_0858,Manufacturing,Urban,Micro,Male,14.19,1,Medium,Yes,No,Social Media,5,No,21.54,Finance
+MSME_0859,Manufacturing,Rural,Micro,Male,15.05,7,Low,No,No,WhatsApp,1,Yes,-18.91,Finance
+MSME_0860,Retail,Semi-Urban,Micro,Female,30.5,5,Low,No,No,Social Media,8,Yes,21.96,Cybersecurity
+MSME_0861,Food,Semi-Urban,Small,Female,14.72,37,High,No,Yes,E-commerce,5,No,9.97,Skills
+MSME_0862,Manufacturing,Semi-Urban,Micro,Male,19.05,7,Low,Yes,Yes,WhatsApp,5,No,-5.77,Finance
+MSME_0863,Manufacturing,Urban,Medium,Male,73.84,170,Medium,No,Yes,E-commerce,9,No,7.57,Infrastructure
+MSME_0864,Manufacturing,Semi-Urban,Micro,Male,8.55,2,Medium,Yes,No,None,8,No,-5.44,Finance
+MSME_0865,Manufacturing,Rural,Micro,Male,6.61,8,Medium,No,Yes,WhatsApp,1,No,9.4,Finance
+MSME_0866,Manufacturing,Rural,Micro,Male,32.14,9,Low,Yes,Yes,Social Media,3,Yes,5.63,Finance
+MSME_0867,Retail,Urban,Micro,Male,13.37,3,High,No,Yes,Social Media,7,No,8.29,Cybersecurity
+MSME_0868,Retail,Urban,Small,Female,16.59,11,Low,No,Yes,WhatsApp,1,No,-4.19,Infrastructure
+MSME_0869,Textile,Urban,Micro,Female,12.57,7,Medium,No,Yes,None,1,No,-2.73,Culture
+MSME_0870,Education,Semi-Urban,Micro,Male,17.19,5,Medium,No,No,None,5,No,10.02,Cybersecurity
+MSME_0871,Manufacturing,Rural,Small,Male,52.41,30,Medium,Yes,Yes,None,9,No,-0.03,Cybersecurity
+MSME_0872,Retail,Urban,Medium,Male,32.5,107,High,Yes,No,Social Media,6,No,6.49,Infrastructure
+MSME_0873,Services,Semi-Urban,Small,Male,33.69,14,Medium,No,Yes,E-commerce,10,No,9.53,Infrastructure
+MSME_0874,Manufacturing,Rural,Micro,Female,8.59,4,Low,Yes,Yes,E-commerce,2,No,2.78,Skills
+MSME_0875,Retail,Semi-Urban,Small,Male,10.07,30,High,Yes,Yes,WhatsApp,9,Yes,16.55,Finance
+MSME_0876,Retail,Semi-Urban,Micro,Male,3.66,4,Medium,No,Yes,E-commerce,6,Yes,3.14,Infrastructure
+MSME_0877,Services,Semi-Urban,Micro,Male,12.36,6,Low,No,Yes,WhatsApp,5,No,2.84,Infrastructure
+MSME_0878,Services,Semi-Urban,Micro,Female,35.66,4,Low,Yes,No,E-commerce,5,Yes,-1.32,Cybersecurity
+MSME_0879,Retail,Urban,Micro,Male,27.39,2,High,Yes,Yes,None,3,No,15.4,Skills
+MSME_0880,Retail,Semi-Urban,Micro,Male,17.59,9,Low,Yes,No,Social Media,6,No,-2.07,Infrastructure
+MSME_0881,Retail,Semi-Urban,Micro,Male,19.82,2,Medium,Yes,Yes,None,4,Yes,17.54,Infrastructure
+MSME_0882,Services,Rural,Small,Female,13.29,41,Medium,No,Yes,Social Media,10,No,6.63,Finance
+MSME_0883,Retail,Semi-Urban,Micro,Female,22.71,6,Low,No,Yes,Social Media,2,No,31.82,Infrastructure
+MSME_0884,Retail,Semi-Urban,Micro,Male,31.8,9,Medium,No,Yes,Multiple,3,No,-1.6,Skills
+MSME_0885,Food,Urban,Micro,Female,7.62,9,Low,Yes,Yes,Multiple,9,No,17.75,Skills
+MSME_0886,Retail,Urban,Medium,Female,24.04,116,Medium,No,Yes,Social Media,9,No,10.1,Skills
+MSME_0887,Services,Urban,Micro,Female,35.14,1,Medium,No,Yes,WhatsApp,6,No,-0.14,Finance
+MSME_0888,Retail,Urban,Micro,Male,15.66,1,Medium,Yes,Yes,Social Media,10,Yes,10.24,Skills
+MSME_0889,Retail,Semi-Urban,Small,Male,30.58,14,Medium,No,Yes,WhatsApp,10,No,9.75,Infrastructure
+MSME_0890,Retail,Rural,Small,Male,108.72,22,High,No,No,Multiple,9,No,1.68,Skills
+MSME_0891,Services,Urban,Micro,Female,18.87,3,Medium,No,Yes,Multiple,4,Yes,9.28,Skills
+MSME_0892,Textile,Urban,Small,Male,25.43,21,Low,No,Yes,E-commerce,5,No,16.63,Finance
+MSME_0893,Food,Rural,Small,Female,12.9,34,Low,Yes,No,WhatsApp,10,No,10.11,Finance
+MSME_0894,Manufacturing,Urban,Small,Male,22.39,44,Medium,Yes,Yes,E-commerce,6,No,0.81,Skills
+MSME_0895,Services,Semi-Urban,Micro,Female,26.47,5,High,No,Yes,WhatsApp,9,No,0.24,Skills
+MSME_0896,Retail,Semi-Urban,Small,Female,22.58,43,High,Yes,Yes,Multiple,5,No,4.13,Infrastructure
+MSME_0897,Retail,Semi-Urban,Micro,Male,10.89,6,High,Yes,Yes,Multiple,8,No,16.12,Culture
+MSME_0898,Textile,Urban,Micro,Female,22.73,7,Low,No,No,E-commerce,1,No,-2.54,Finance
+MSME_0899,Retail,Urban,Micro,Male,48.29,9,Medium,No,Yes,WhatsApp,5,No,8.92,Finance
+MSME_0900,Retail,Semi-Urban,Micro,Female,26.29,6,Medium,No,No,Social Media,10,No,-10.62,Skills
+MSME_0901,Retail,Semi-Urban,Micro,Male,35.77,3,Low,No,No,Social Media,1,No,10.95,Skills
+MSME_0902,Retail,Urban,Small,Male,17.42,29,Low,No,Yes,Multiple,10,No,12.52,Infrastructure
+MSME_0903,Retail,Semi-Urban,Micro,Female,31.5,5,High,No,Yes,WhatsApp,6,Yes,25.28,Culture
+MSME_0904,Manufacturing,Urban,Micro,Male,23.75,8,Low,Yes,Yes,WhatsApp,7,Yes,14.25,Culture
+MSME_0905,Manufacturing,Semi-Urban,Micro,Female,11.35,8,Low,Yes,Yes,WhatsApp,5,No,0.99,Finance
+MSME_0906,Textile,Urban,Micro,Male,24.32,6,Low,Yes,Yes,Multiple,1,Yes,-10.35,Cybersecurity
+MSME_0907,Food,Rural,Medium,Male,11.08,210,High,Yes,Yes,Social Media,6,Yes,10.14,Finance
+MSME_0908,Retail,Urban,Micro,Male,13.74,8,Medium,Yes,Yes,Multiple,10,Yes,1.73,Infrastructure
+MSME_0909,Retail,Urban,Micro,Male,22.5,8,Medium,Yes,Yes,Multiple,5,No,8.34,Infrastructure
+MSME_0910,Manufacturing,Urban,Micro,Male,24.01,2,High,No,No,Multiple,6,Yes,-2.2,Infrastructure
+MSME_0911,Manufacturing,Urban,Micro,Male,9.84,4,Low,No,Yes,WhatsApp,10,No,3.27,Finance
+MSME_0912,Retail,Rural,Micro,Male,37.8,2,Medium,Yes,No,Social Media,7,No,-12.0,Skills
+MSME_0913,Services,Rural,Small,Male,28.31,21,Low,No,No,WhatsApp,7,No,-5.46,Skills
+MSME_0914,Manufacturing,Urban,Medium,Female,13.16,158,Low,No,Yes,WhatsApp,2,No,-6.87,Finance
+MSME_0915,Manufacturing,Urban,Micro,Female,7.98,7,High,Yes,No,Social Media,3,Yes,13.73,Finance
+MSME_0916,Manufacturing,Semi-Urban,Small,Male,18.41,34,Medium,No,Yes,E-commerce,6,No,-3.27,Infrastructure
+MSME_0917,Retail,Rural,Small,Female,15.37,41,Low,No,Yes,WhatsApp,3,No,18.78,Skills
+MSME_0918,Education,Semi-Urban,Small,Male,21.5,33,Low,Yes,Yes,Multiple,2,No,-3.17,Infrastructure
+MSME_0919,Food,Urban,Micro,Female,16.15,9,Medium,No,Yes,Social Media,4,Yes,25.96,Finance
+MSME_0920,Retail,Urban,Micro,Female,6.02,8,Low,Yes,Yes,E-commerce,5,No,-14.49,Culture
+MSME_0921,Textile,Semi-Urban,Micro,Female,15.91,2,Low,No,Yes,None,10,No,9.24,Finance
+MSME_0922,Manufacturing,Urban,Small,Male,16.72,32,Low,Yes,Yes,None,9,No,5.39,Culture
+MSME_0923,Textile,Semi-Urban,Small,Female,29.38,22,Low,No,Yes,Multiple,3,No,-7.11,Skills
+MSME_0924,Food,Urban,Micro,Male,13.21,2,High,Yes,Yes,None,3,No,-0.51,Skills
+MSME_0925,Manufacturing,Semi-Urban,Micro,Other,54.99,4,Low,No,Yes,Multiple,6,No,2.39,Culture
+MSME_0926,Retail,Urban,Medium,Male,6.38,112,Low,Yes,Yes,WhatsApp,5,No,7.5,Finance
+MSME_0927,Retail,Semi-Urban,Small,Male,44.11,14,Medium,No,Yes,E-commerce,6,Yes,-4.36,Finance
+MSME_0928,Manufacturing,Urban,Medium,Female,17.56,218,High,No,Yes,Social Media,7,No,9.25,Skills
+MSME_0929,Services,Semi-Urban,Small,Female,33.64,19,Low,No,Yes,Social Media,3,No,6.2,Finance
+MSME_0930,Retail,Urban,Micro,Male,21.07,8,Low,No,No,Social Media,5,No,12.79,Skills
+MSME_0931,Retail,Semi-Urban,Micro,Female,39.79,2,Low,No,Yes,Social Media,8,Yes,-3.62,Finance
+MSME_0932,Food,Semi-Urban,Small,Male,15.92,27,Medium,No,No,Social Media,4,Yes,0.91,Culture
+MSME_0933,Healthcare,Semi-Urban,Micro,Male,10.39,7,Medium,No,Yes,Social Media,10,No,19.42,Infrastructure
+MSME_0934,Manufacturing,Semi-Urban,Micro,Male,47.1,4,High,No,No,Social Media,2,No,-4.06,Finance
+MSME_0935,Retail,Semi-Urban,Small,Male,18.76,35,High,No,Yes,Multiple,4,No,-8.92,Culture
+MSME_0936,Retail,Rural,Micro,Male,22.94,5,Medium,Yes,Yes,Social Media,2,No,-1.31,Skills
+MSME_0937,Retail,Urban,Small,Male,42.13,25,Medium,Yes,Yes,None,3,Yes,-12.76,Skills
+MSME_0938,Education,Rural,Micro,Male,10.81,3,Medium,Yes,Yes,Social Media,4,No,21.73,Skills
+MSME_0939,Retail,Urban,Medium,Male,28.71,78,Low,No,Yes,Multiple,4,No,2.17,Infrastructure
+MSME_0940,Manufacturing,Urban,Micro,Male,14.1,7,High,Yes,Yes,Multiple,10,No,2.27,Skills
+MSME_0941,Retail,Urban,Micro,Female,18.55,5,Low,No,No,None,9,No,12.43,Infrastructure
+MSME_0942,Manufacturing,Urban,Small,Female,20.98,23,Low,No,Yes,None,10,No,-2.26,Finance
+MSME_0943,Services,Semi-Urban,Micro,Male,8.17,1,Medium,Yes,Yes,Social Media,6,No,2.84,Cybersecurity
+MSME_0944,Food,Semi-Urban,Small,Male,12.59,42,Low,No,No,Multiple,9,No,-2.52,Infrastructure
+MSME_0945,Retail,Semi-Urban,Small,Male,45.18,34,Medium,Yes,Yes,Multiple,4,No,-12.55,Finance
+MSME_0946,Retail,Semi-Urban,Micro,Male,34.18,5,Medium,Yes,No,Multiple,9,Yes,5.51,Infrastructure
+MSME_0947,Retail,Urban,Micro,Female,19.34,1,Medium,No,Yes,None,9,No,15.26,Infrastructure
+MSME_0948,Education,Urban,Micro,Male,23.24,7,High,Yes,No,WhatsApp,6,No,5.79,Finance
+MSME_0949,Textile,Urban,Micro,Male,16.83,9,Low,Yes,Yes,Multiple,5,No,14.2,Finance
+MSME_0950,Manufacturing,Urban,Medium,Male,45.33,235,Medium,No,No,Social Media,3,Yes,-5.96,Finance
+MSME_0951,Services,Urban,Small,Male,17.81,23,Medium,Yes,No,E-commerce,5,No,-2.54,Culture
+MSME_0952,Services,Urban,Small,Female,23.08,38,Medium,No,Yes,Social Media,3,No,-7.94,Infrastructure
+MSME_0953,Retail,Semi-Urban,Small,Female,39.95,29,Medium,No,Yes,Multiple,5,No,8.67,Skills
+MSME_0954,Education,Semi-Urban,Micro,Male,12.6,3,Low,Yes,Yes,Social Media,5,Yes,1.82,Finance
+MSME_0955,Manufacturing,Rural,Medium,Male,51.18,230,Medium,Yes,No,Social Media,2,No,1.45,Skills
+MSME_0956,Manufacturing,Rural,Small,Female,8.02,48,Low,No,Yes,E-commerce,9,Yes,11.69,Skills
+MSME_0957,Manufacturing,Semi-Urban,Small,Female,53.4,22,High,No,Yes,None,7,Yes,0.27,Infrastructure
+MSME_0958,Retail,Urban,Small,Male,16.06,27,Low,Yes,Yes,E-commerce,6,Yes,15.8,Cybersecurity
+MSME_0959,Retail,Semi-Urban,Micro,Male,17.36,7,Medium,No,Yes,Social Media,5,No,7.36,Skills
+MSME_0960,Services,Semi-Urban,Small,Male,6.46,42,Low,Yes,Yes,Social Media,4,Yes,1.34,Skills
+MSME_0961,Retail,Urban,Micro,Male,15.29,7,Low,No,No,None,8,No,-10.52,Skills
+MSME_0962,Services,Urban,Micro,Male,10.76,8,Medium,Yes,Yes,Multiple,2,No,11.63,Culture
+MSME_0963,Retail,Rural,Micro,Male,13.95,2,High,Yes,No,Multiple,8,No,7.83,Finance
+MSME_0964,Manufacturing,Urban,Medium,Male,18.5,122,Medium,Yes,Yes,WhatsApp,1,No,8.31,Skills
+MSME_0965,Retail,Semi-Urban,Small,Male,35.68,42,High,No,Yes,Multiple,10,No,8.63,Infrastructure
+MSME_0966,Manufacturing,Semi-Urban,Small,Female,22.75,41,Medium,No,Yes,WhatsApp,1,No,-0.29,Finance
+MSME_0967,Services,Urban,Small,Male,24.16,26,Medium,No,Yes,E-commerce,3,No,3.49,Finance
+MSME_0968,Retail,Urban,Micro,Male,10.41,3,Low,Yes,No,WhatsApp,5,No,0.41,Infrastructure
+MSME_0969,Manufacturing,Urban,Medium,Male,11.84,119,High,Yes,No,WhatsApp,6,Yes,17.5,Finance
+MSME_0970,Manufacturing,Urban,Micro,Male,59.1,3,Low,Yes,Yes,None,4,Yes,2.25,Skills
+MSME_0971,Services,Urban,Micro,Female,12.92,8,High,No,Yes,E-commerce,7,No,-1.19,Skills
+MSME_0972,Education,Rural,Micro,Male,54.26,5,High,No,Yes,WhatsApp,7,No,18.19,Skills
+MSME_0973,Services,Urban,Small,Male,17.36,43,High,No,No,Social Media,2,No,17.1,Finance
+MSME_0974,Retail,Semi-Urban,Small,Female,20.11,29,Medium,Yes,No,Social Media,2,No,7.36,Cybersecurity
+MSME_0975,Retail,Urban,Micro,Male,38.18,9,Medium,No,No,E-commerce,2,No,3.7,Finance
+MSME_0976,Retail,Rural,Micro,Female,43.08,4,Medium,Yes,Yes,Social Media,2,No,1.2,Infrastructure
+MSME_0977,Manufacturing,Urban,Small,Male,18.79,19,Low,No,Yes,Social Media,9,Yes,4.56,Finance
+MSME_0978,Retail,Urban,Micro,Male,15.91,8,Medium,Yes,Yes,None,5,No,-3.75,Skills
+MSME_0979,Manufacturing,Rural,Small,Male,19.42,30,Low,No,Yes,None,8,No,9.83,Finance
+MSME_0980,Manufacturing,Rural,Medium,Male,24.6,60,Medium,Yes,Yes,None,5,No,21.53,Finance
+MSME_0981,Retail,Urban,Micro,Female,34.29,1,Low,Yes,Yes,E-commerce,5,No,10.63,Finance
+MSME_0982,Food,Rural,Micro,Female,20.14,7,Low,No,Yes,Multiple,1,No,-6.03,Skills
+MSME_0983,Retail,Urban,Small,Male,29.12,25,Low,Yes,No,Multiple,6,No,9.55,Skills
+MSME_0984,Retail,Urban,Small,Male,53.68,44,Medium,Yes,No,Multiple,4,No,6.95,Finance
+MSME_0985,Services,Urban,Micro,Female,25.25,8,Medium,No,Yes,E-commerce,3,No,9.46,Cybersecurity
+MSME_0986,Manufacturing,Urban,Medium,Female,24.22,61,Low,No,Yes,WhatsApp,6,No,-3.2,Finance
+MSME_0987,Services,Semi-Urban,Micro,Male,8.07,3,Medium,No,Yes,Multiple,2,No,5.03,Skills
+MSME_0988,Manufacturing,Urban,Micro,Male,4.14,1,Low,Yes,No,Social Media,8,No,13.83,Finance
+MSME_0989,Retail,Urban,Small,Male,25.36,30,Medium,No,No,Social Media,1,Yes,-5.7,Skills
+MSME_0990,Food,Semi-Urban,Small,Female,18.97,45,Medium,No,No,WhatsApp,9,No,0.51,Culture
+MSME_0991,Food,Semi-Urban,Micro,Male,14.75,1,Medium,Yes,No,Social Media,8,No,2.12,Skills
+MSME_0992,Services,Urban,Small,Male,23.25,41,Medium,No,Yes,Multiple,1,No,14.98,Finance
+MSME_0993,Retail,Semi-Urban,Micro,Female,19.37,9,Low,Yes,Yes,E-commerce,10,No,16.47,Finance
+MSME_0994,Manufacturing,Urban,Micro,Male,39.51,6,Medium,Yes,Yes,E-commerce,9,No,-14.15,Culture
+MSME_0995,Manufacturing,Semi-Urban,Micro,Male,21.15,8,Medium,Yes,Yes,None,2,No,14.98,Finance
+MSME_0996,Retail,Semi-Urban,Small,Male,12.83,36,Medium,Yes,No,WhatsApp,3,No,16.79,Skills
+MSME_0997,Education,Rural,Micro,Male,36.38,4,Medium,No,Yes,Social Media,2,No,16.15,Finance
+MSME_0998,Retail,Urban,Micro,Male,17.63,9,Low,No,Yes,E-commerce,8,No,-0.3,Finance
+MSME_0999,Healthcare,Urban,Micro,Male,27.55,2,Medium,No,Yes,None,2,No,2.7,Finance
+MSME_1000,Manufacturing,Urban,Small,Male,15.08,18,Medium,No,No,WhatsApp,10,No,-10.67,Culture
